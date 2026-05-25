@@ -1,0 +1,8 @@
+Turn 1: User: I'm interested in opening one of those tax-free savings plans I've heard about.
+Turn 2: Agent: A TFSA is a great choice. I can help you set that up in just a few minutes.
+Turn 3: User: Great. How much can I actually put in there each year?
+Turn 4: Agent: The annual limit for this year is $7,000, but you might have unused room from previous years.
+Turn 5: User: Okay. And if I have some money in a registered investment that's about to finish its term, can I move it out?
+Turn 6: Agent: Yes, once that investment matures, you can choose to withdraw the funds or move them elsewhere.
+Turn 7: User: I think I'll want to take a portion of it as cash when it's done.
+Turn 8: Agent: We can definitely arrange for a partial payout at that time.

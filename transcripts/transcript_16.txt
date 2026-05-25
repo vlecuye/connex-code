@@ -1,0 +1,8 @@
+Turn 1: User: Hi, I need to know the current rate for converting Canadian dollars to Euros.
+Turn 2: Agent: Certainly. The current mid-market rate is approximately 0.68 Euros for every Canadian dollar.
+Turn 3: User: Okay. I need to send about five thousand dollars to a bank in Germany.
+Turn 4: Agent: I can help you set up an international wire transfer for that. I'll need the IBAN and SWIFT code.
+Turn 5: User: I have all the details right here. How long will it take for the recipient to see the money?
+Turn 6: Agent: Usually, an international transfer like this takes between 3 to 5 business days to be fully processed.
+Turn 7: User: Is there any way to make it go faster? I'm in a bit of a rush.
+Turn 8: Agent: Unfortunately, the timeline mostly depends on the receiving bank's internal processing systems.

@@ -1,0 +1,5 @@
+Turn 1: User: I need to set up my monthly electricity payment in my account. How do I get that started?
+Turn 2: Agent: I can help you add a new payee. Do you have the account number from your utility statement?
+Turn 3: User: Yes, hold on. Actually, I sent a payment manually last week for my water bill, but I don't see it reflected in my history. Did it go through?
+Turn 4: Agent: Let me check the status of that transaction for you... I see it's still pending.
+Turn 5: User: Pending? That's annoying. And why was I charged $15 last month just for having the account? I thought this was a no-fee plan.

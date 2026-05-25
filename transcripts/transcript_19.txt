@@ -1,0 +1,10 @@
+Turn 1: User: Hello, I'm calling because my credit card just got declined at the grocery store. I've been using it every week for months without any issues.
+Turn 2: Agent: I'm sorry to hear that. Let me look into your account. Can you confirm your full name and the last four digits of the card?
+Turn 3: User: Yes, it's Sarah Jenkins, and the card ends in 4492. It worked fine yesterday, and I haven't reported it lost or anything.
+Turn 4: Agent: Thank you, Sarah. I see here that the card is indeed in a blocked status. It was triggered earlier today.
+Turn 5: User: But why? I haven't done anything unusual. No big purchases, no travel. Is there fraud on it?
+Turn 6: Agent: Looking at the recent transactions, I don't see any suspicious activity that would typically trigger a fraud block. The system just has it marked as "Blocked - Reason Unknown."
+Turn 7: User: That's very frustrating. I'm standing here with my groceries. Can you just unblock it so I can pay?
+Turn 8: Agent: I understand your frustration. Since there's no specific fraud flag, I can attempt to re-activate it for you now, but I'll need to run a quick secondary verification first.
+Turn 9: User: Fine, let's do it. I just need my card to work.
+Turn 10: Agent: Okay, I've sent a code to your registered mobile number. Please read it back to me.

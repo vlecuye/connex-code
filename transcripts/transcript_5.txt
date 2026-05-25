@@ -1,0 +1,8 @@
+Turn 1: User: Hello, I can't find my wallet and I'm worried about my bank card.
+Turn 2: Agent: I'm sorry to hear that. I can put a temporary hold on your card right now for security.
+Turn 3: User: Yes, please do that. I've looked everywhere and I'm starting to think it's gone for good.
+Turn 4: Agent: The block is active. If you don't find it, would you like me to order a new one?
+Turn 5: User: I think it's best to just get a new one sent out. What's the process?
+Turn 6: Agent: I can initiate that for you now. The old card will be permanently cancelled.
+Turn 7: User: That's fine. Will the new card have the same number or a different one?
+Turn 8: Agent: It will have a new card number for your protection. You'll receive it in about 5-7 business days.

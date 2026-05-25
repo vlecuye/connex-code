@@ -1,0 +1,8 @@
+Turn 1: User: I just tried to buy groceries and my card was declined. What's going on?
+Turn 2: Agent: It looks like there's a security hold on your account due to some unusual activity earlier today.
+Turn 3: User: I saw some weird charges this morning. Is that what you're talking about?
+Turn 4: Agent: Yes, our fraud department is currently looking into several transactions from an overseas merchant.
+Turn 5: User: Well, how long is this going to take? I need to be able to use my account.
+Turn 6: Agent: The investigation is still in its early stages. I can check for any updates from the team.
+Turn 7: User: This is really frustrating. I'm the one who reported this and now I'm the one being punished.
+Turn 8: Agent: I understand, but we have to keep the account locked to prevent any more unauthorized withdrawals while we work.

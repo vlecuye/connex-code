@@ -1,0 +1,8 @@
+Turn 1: User: Hi, I need the routing information for my chequing account.
+Turn 2: Agent: Certainly. Your transit number is 00123 and the institution number is 010.
+Turn 3: User: Thanks. I want to set up a new monthly payment for my hydro bill.
+Turn 4: Agent: I can add that payee for you. I just need the account number from your bill.
+Turn 5: User: It's 987654321. I'll make a payment now too.
+Turn 6: Agent: Processed. Is there anything else you'd like to check on today?
+Turn 7: User: Actually, can you confirm if my last phone bill payment went through okay?
+Turn 8: Agent: Let me check... yes, that $75 payment was successfully processed on the 15th.

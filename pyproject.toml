@@ -1,0 +1,14 @@
+[project]
+name = "transcript-analyzer"
+version = "0.1.0"
+description = "Banking transcript analysis pipeline using Gemini 3.5 Flash"
+dependencies = [
+    "google-genai",
+    "google-cloud-storage",
+    "python-dotenv",
+]
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

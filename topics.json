@@ -1,0 +1,2198 @@
+[
+  {
+    "display_name": "ABM Location",
+    "description": "The customer is calling to ask about the location of Automated Banking Machines (ABM).\n\nThey may want to know where the ABM is located."
+  },
+  {
+    "display_name": "ABM PIN Resets",
+    "description": "The customer is calling to request a reset of their ABM PIN. They may need assistance due to forgetting their current PIN, suspecting unauthorized access, or wanting to enhance their account security by changing their PIN."
+  },
+  {
+    "display_name": "ABM Transaction Inquiry - ABM Deposits",
+    "description": "The customer is reaching out to ask about a deposit made at an automated banking machine (ABM). They may be looking to verify that the deposit was successfully credited to their account, inquire about the processing time for the deposit, or check for any discrepancies related to the transaction."
+  },
+  {
+    "display_name": "ABM Transaction Inquiry - ABM Withdrawals",
+    "description": "The customer is calling to inquire about a recent withdrawal made at an automated banking machine (ABM). They may want to confirm the amount withdrawn, check if the transaction was processed correctly, or seek clarification on any fees associated with the withdrawal."
+  },
+  {
+    "display_name": "Account Nicknaming",
+    "description": "The customer is interested in customizing their account by assigning a nickname. They may want to create a more personalized experience by making their account easier to identify, or they could be looking to update an existing nickname for clarity or preference."
+  },
+  {
+    "display_name": "Add/Delete Bill - Add Bill",
+    "description": "The customer is calling to request the addition of a new bill to their account. They may want to set up a new payment arrangement for a service provider or inquire about the process for adding a biller to their existing list."
+  },
+  {
+    "display_name": "Add/Delete Bill - Delete Bill",
+    "description": "The customer is reaching out to request the removal of a bill from their account. They may wish to discontinue payments to a specific service provider or need assistance with the steps required to delete a biller from their list."
+  },
+  {
+    "display_name": "Balance Alerts",
+    "description": "The customer is interested in setting up or modifying their balance alerts. They may want to receive notifications when their account balance falls below a certain threshold or inquire about the frequency and delivery methods of these alerts."
+  },
+  {
+    "display_name": "Balance Inquiries",
+    "description": "The customer is calling to obtain information about their account balance. They may want to verify their current balance, inquire about recent transactions affecting their balance, or seek clarification on any discrepancies they have noticed."
+  },
+  {
+    "display_name": "Bank Card International Access",
+    "description": "The customer is calling to ask about if their bank card other than a credit card can be used outside of their country."
+  },
+  {
+    "display_name": "Bank Card Position",
+    "description": "The customer is inquiring about positioning of their accounts on their debit card. They may want to confirm which account is in the chequing position, move accounts to a new position on the card, or add/delete accounts from their card."
+  },
+  {
+    "display_name": "Bank to Bank Add/Delete - Add External Account",
+    "description": "The customer is calling to request the addition of an external account to their banking profile. They may want to link a new account for easier fund transfers or to facilitate payments between different financial institutions."
+  },
+  {
+    "display_name": "Bank to Bank Add/Delete - Delete External Account",
+    "description": "The customer is reaching out to request the deletion of an external account from their banking profile. They may wish to remove an account that is no longer in use or to ensure that their financial information remains up to date and secure."
+  },
+  {
+    "display_name": "Banking Details",
+    "description": "The customer is calling to inquire about their banking details. They may want to verify their account information such as institution number, branch/transit number and account number."
+  },
+  {
+    "display_name": "Beneficiary",
+    "description": "The customer is inquiring about adding or updating a beneficiary on their account. They may want to understand the process for designating a beneficiary, seek clarification on the required documentation, or ask about the implications of making changes to their beneficiary information."
+  },
+  {
+    "display_name": "Bill Payment Transaction Inquiry",
+    "description": "The customer is calling to inquire about a recent bill payment transaction. They may want to confirm the status of the payment, seek clarification on any discrepancies, or request details regarding the processing timeline."
+  },
+  {
+    "display_name": "Bill Reversal",
+    "description": "The customer is contacting us to discuss a bill reversal. They may want to inquire about the process for reversing a recent transaction, seek clarification on eligibility criteria for a reversal, or request assistance with a specific billing issue that requires correction."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Activated - Blocked reason unknown",
+    "description": "The customer is reaching out to discuss an activated account that is currently blocked for an unknown reason. They may want to seek clarification on the cause of the block, inquire about the steps needed to resolve the issue, or ask for assistance in regaining access to their account."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Blocked to prevent unwanted efts",
+    "description": "The customer is contacting us to block a card or account to prevent unauthorized electronic funds transfers (EFTs). They may want to inquire about the reasons for the block, seek assistance in unblocking their card or account, or understand the process for ensuring their account's security moving forward."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Card Cancelled (not replaced; cx no longer has card)",
+    "description": "The customer is calling to address a situation where their card has been cancelled and not replaced. They may want to understand the reasons for the cancellation, inquire about the process for obtaining a new card, or seek assistance with any related account issues."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Chargebacks",
+    "description": "The customer is calling to inquire about a blocked account due to chargeback issues. They may want to understand the chargeback process, seek clarification on the status of their account, or ask about the steps needed to resolve any outstanding chargeback disputes."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Divestiture",
+    "description": "The customer is reaching out to discuss a blocked account related to divestiture. They may want to understand the reasons for the block, inquire about the process for resolving the issue, or seek guidance on any necessary actions they need to take."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Fraud",
+    "description": "The customer is calling to address a blocked account due to suspected fraud. They may want to understand the reasons for the block, inquire about the steps being taken to investigate the issue, or seek assistance in securing their account."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Misplaced Card - Activation",
+    "description": "The customer is reaching out to activate a card that was previously misplaced. They may need assistance with the activation process, confirmation of the card's status, or information on any necessary steps to ensure the card is ready for use."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Misplaced Card - Blocked",
+    "description": "The customer is calling to address a blocked card due to misplacement. They may want to understand the reasons for the block, inquire about the process for unblocking the card, or seek guidance on obtaining a replacement card."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Missing ID",
+    "description": "The customer is calling to discuss a blocked account resulting from missing identification. They may need to understand what forms of ID are acceptable, ask about the process for submitting their identification, or inquire about the timeline for unblocking their account."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Missing Signature",
+    "description": "The customer is calling to address an issue related to a blocked card or account due to a missing signature. They may want to inquire about the specific requirements for providing a signature, seek assistance in unblocking their card or account, or understand the implications of the missing signature on their access to funds."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - New Client Account Review",
+    "description": "The customer is contacting support regarding a review of their new  account that has been blocked. They may want to understand the review process, inquire about any outstanding documentation needed, or seek clarification on the timeline for resolution."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - No Debits Allowed",
+    "description": "The customer is calling to address an account that has been restricted from making debits. They may want to understand the reasons for this restriction, inquire about the duration of the block, or seek guidance on how to resolve the issue."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - NPNA",
+    "description": "The customer is contacting support regarding a blocked account due to NPNA (Non Payment Non Accrual). They may want to understand the implications of this status, inquire about the steps needed to regain access, or seek assistance in resolving any payment issues."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Requirement To Pay",
+    "description": "The customer is contacting support regarding a blocked account due to a requirement to pay from Canada Revenue Agency (CRA). They may want to clarify the payment obligations, inquire about the impact on their account access, or seek guidance on how to fulfill the requirement."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Third Party Deposit",
+    "description": "The customer is reaching out to discuss a blocked account related to a third-party deposit. They may want to understand the reasons for the block, inquire about the necessary steps to resolve the issue, or seek information on how third-party deposits are handled."
+  },
+  {
+    "display_name": "Blocked Cards and Accounts - Toggled",
+    "description": "The customer is reaching out to request that their blocked account be activated or unblocked and re-block or block again.\n\nThey may need to make a transfer from a blocked account, so the customer will request agent to unblock the account first, make the transfer and re-block again."
+  },
+  {
+    "display_name": "Call Back Not Required (IVR Callback)",
+    "description": "The customer requested a call back in the IVR but no longer requires assistance."
+  },
+  {
+    "display_name": "Card Holds and Limits Inquiry",
+    "description": "The customer is inquiring about card holds and limits associated with their account. They may want to understand the current hold amounts on their card transactions, seek clarification on their spending limits, or inquire about the process for adjusting these limits."
+  },
+  {
+    "display_name": "Card Limit Temp Increases (B4/B6)",
+    "description": "The customer is inquiring about temporary increases to their card limit. They may want to understand the eligibility criteria for such increases, request a specific temporary limit adjustment, or seek clarification on the duration and terms of the increase."
+  },
+  {
+    "display_name": "Card Limit Temp Increases Inquiry",
+    "description": "The customer is calling to increase their card limit in a short period of time instead of permanently.\n\nThey may want to make a big purchase, and they need extra limit for that so that's why they need to increase their card limit in a short period of time."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Calling for Debit Card Number",
+    "description": "The customer is contacting us to request their debit card number. They may need this information for online transactions or account verification purposes, or they could be looking to confirm their card details for security reasons."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Debit Card Delivery Timelines",
+    "description": "The customer is inquiring about the delivery timelines for their debit card. They may want to understand when they can expect to receive their card after requesting a replacement or be looking for updates on the status of their card delivery."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Did not Receive Replacement Debit Card",
+    "description": "The customer is reaching out because they have not received their replacement debit card. They may be seeking assistance in tracking the status of their card delivery or looking for solutions if the card has been lost in transit."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Replace a Card - Expired",
+    "description": "The customer is calling to request a replacement for an expired card. They may want to confirm the process for obtaining a new card and inquire about any changes to their card features or benefits with the new issuance."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Replace a Card - Fraud",
+    "description": "The customer is reaching out to replace a card following suspected fraudulent activity. They may have already reported the incident and now need a new card issued to prevent further risk, or they could be confirming next steps after fraud has been detected."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Replace a Damaged Card - Card Not Working - ABM",
+    "description": "The customer is reaching out because their card is not functioning at an Automated Banking Machine (ABM). They may be seeking troubleshooting advice or looking to initiate a replacement if the card is determined to be faulty."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Replace a Damaged Card - Card Not Working - ABM & POS",
+    "description": "The customer is calling about a card that is not functioning at both Automated Banking Machines (ABM) and Point of Sale (POS) terminals. They may be looking for immediate assistance to resolve the issue or seeking to initiate a replacement if the card is deemed unusable."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Replace a Damaged Card - Card Not Working - POS",
+    "description": "The customer is contacting us regarding a card that is not working at Point of Sale (POS) terminals. They may want to explore potential reasons for the malfunction or inquire about the process for obtaining a replacement card."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Replace a Damaged Card - Chip Damaged",
+    "description": "The customer is calling to request a replacement for a card with a damaged chip. They may need assistance in understanding the implications of the chip damage on their card's functionality or want to know the steps required to receive a new card."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Replace a Damaged Card - Cracked - User Error",
+    "description": "The customer is reaching out to replace a damaged card that has cracked due to user error. They may want to understand the process for obtaining a new card and any potential fees associated with the replacement, or they could be inquiring about how to prevent similar issues in the future."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Replace a Damaged Card - Numbers Worn Off",
+    "description": "The customer is contacting us to replace a card with worn-off numbers that are no longer legible. They may be looking for information on how to initiate the replacement process or seeking advice on how to handle transactions with a card that has become difficult to use."
+  },
+  {
+    "display_name": "Card Replacements and Inquiries - Replace a Lost/Stolen Card",
+    "description": "The customer is calling to address issues related to a lost or stolen card. They may want to request a replacement card, inquire about the process for reporting the loss, or seek information on any potential fraudulent activity associated with their account."
+  },
+  {
+    "display_name": "CDIC",
+    "description": "The customer is calling to inquire about the Canada Deposit Insurance Corporation (CDIC) coverage. They may want to understand what types of deposits are insured, the limits of coverage, or how their accounts are protected under CDIC regulations."
+  },
+  {
+    "display_name": "Chargeback Inquiries",
+    "description": "The customer is calling to inquire about the chargeback process related to a recent transaction. They may want to understand the eligibility criteria for initiating a chargeback, seek clarification on the timeline for resolution, or request updates on the status of an existing chargeback claim."
+  },
+  {
+    "display_name": "Chat",
+    "description": "The customer is reaching out to inquire about the chat support services available. They may want to understand how to initiate a chat session for assistance, or they could be looking for information on the types of inquiries that can be addressed through chat support."
+  },
+  {
+    "display_name": "Chat Bot",
+    "description": "The customer is reaching out to inquire about the functionalities of the chat bot. They may want to understand how to effectively use the chat bot for assistance with their banking needs or seek clarification on the types of inquiries the chat bot can handle."
+  },
+  {
+    "display_name": "Cheque Order",
+    "description": "The customer is calling to inquire about ordering cheques for their account. They may want to understand the process for placing an order, ask about the different styles or quantities available, or seek clarification on any associated fees."
+  },
+  {
+    "display_name": "Cheque Transactions",
+    "description": "The customer is inquiring about cheque transactions related to their account. They may want to verify the status of a specific cheque, request information on how to deposit or cash a cheque, or seek clarification on any fees associated with cheque processing."
+  },
+  {
+    "display_name": "CIF Merge",
+    "description": "The customer is calling to inquire about the merging of their customer information files. They may want to understand the process involved in consolidating their accounts, seek clarification on the implications of the merge, or ask about the timeline for completion."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - Chequing Account",
+    "description": "The customer is calling to discuss options related to applying for a chequing account. They may be interested in opening a new account, inquiring about features and benefits, or seeking assistance with account management."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - GIC",
+    "description": "The customer is reaching out to discuss Guaranteed Investment Certificates (GIC). They may be interested in learning about different GIC options, interest rates, or the terms associated with investing in a GIC."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - GIC ladder",
+    "description": "The customer is reaching out to inquire about GIC laddering strategies. They may want to learn how to structure their GIC investments for better liquidity and interest rate management, or discuss the benefits of this approach."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - HISA",
+    "description": "The customer is calling to discuss options related to applying for a High-Interest Savings Accounts (HISA). They may be interested in the interest rates offered, the account's features, or how to open a new HISA."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - Loan",
+    "description": "The customer is reaching out to explore loan options. They may want to discuss the types of loans available, inquire about interest rates, or understand the application process for obtaining a loan."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - Mortgage",
+    "description": "The customer is reaching out to discuss mortgage options. They may want to inquire about different mortgage products, interest rates, or the steps involved in the mortgage application process."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - Multi-Currency Account",
+    "description": "The customer is calling to learn more about Multi-Currency Accounts. They may be interested in the benefits of holding multiple currencies, transaction fees, or how to open such an account."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - Mutual Fund",
+    "description": "The customer is reaching out to inquire about mutual fund options. They may want to understand the different types of mutual funds available, associated fees, or how to invest in mutual funds."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - Overdraft",
+    "description": "The customer is reaching out to explore overdraft options. They may want to understand the terms and conditions of overdraft protection, inquire about limits, or discuss how to apply for this service."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - PLC",
+    "description": "The customer is calling to inquire about Personal Lines of Credit (PLC). They may want to understand the application process, discuss interest rates, or explore how a PLC can meet their financial needs."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - RGIC",
+    "description": "The customer is calling to discuss options related to applying for a Registered Guaranteed Investment Certificates (RGIC). They may be interested in the terms, interest rates, or how to invest in an RGIC."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - RGIC ladder",
+    "description": "The customer is contacting us to discuss the concept of an RGIC ladder. They may want to understand how this investment strategy works, the benefits of laddering, or how to set up an RGIC ladder."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - RRSP",
+    "description": "The customer is calling to discuss options related to applying for a  Registered Retirement Savings Plan (RRSP). They may be interested in exploring investment strategies, understanding contribution limits, or seeking advice on maximizing their retirement savings."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - Simplii Credit Card (Visa)",
+    "description": "The customer is calling to inquire about the Simplii Credit Card. They may want to understand the benefits, rewards program, or the application process for obtaining this credit card."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - SPLC",
+    "description": "The customer is contacting us to inquire about Secured Personal Lines of Credit (SPLC). They may want to understand the benefits, application requirements, or how to access funds through an SPLC."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - TFSA",
+    "description": "The customer is calling to discuss options related to applying for a Tax-Free Savings Accounts (TFSA). They may be interested in the contribution limits, investment options available, or how to open a TFSA."
+  },
+  {
+    "display_name": "Client Initiated Sales Conversations - USD Account",
+    "description": "The customer is contacting us to discuss options for a USD account. They may want to understand the benefits, fees associated with the account, or how to open a USD account."
+  },
+  {
+    "display_name": "Close Accounts - Attempted to retain business",
+    "description": "The customer is calling to discuss the closure of their accounts and the agent attempts to retain the customer's business. They could be seeking clarification on the reasons for their account closure, exploring options to resolve any issues, or inquiring about potential incentives or services that might encourage them to stay."
+  },
+  {
+    "display_name": "Close Accounts - Client did not want to provide reason",
+    "description": "The customer is contacting us to close their account but prefers not to disclose their reasons for doing so. They may be looking for a straightforward process to finalize the closure without needing to provide additional information."
+  },
+  {
+    "display_name": "Close Accounts - Closing after promo payout",
+    "description": "The customer is reaching out to close their account following the payout of a promotional offer. They may want to confirm that the closure can proceed now that they have received the benefits of the promotion."
+  },
+  {
+    "display_name": "Close Accounts - Closing whole portfolio",
+    "description": "The customer is reaching out to close their entire portfolio of accounts. They may be looking for guidance on the steps involved in this process or seeking clarification on any final transactions or balances that need to be addressed."
+  },
+  {
+    "display_name": "Close Accounts - Complaint",
+    "description": "The customer is calling to close their account following a complaint. They may want to discuss their dissatisfaction with services or experiences that led to their decision to terminate their account."
+  },
+  {
+    "display_name": "Close Accounts - Divested",
+    "description": "The customer is contacting us to inquire on their closed account as they have been divested from the bank. They may want to understand the implications of this decision and confirm the steps required to close their account."
+  },
+  {
+    "display_name": "Close Accounts - Dormant Account",
+    "description": "The customer is reaching out to close a dormant account. They may want to confirm the status of the account and inquire about any necessary actions to complete the closure process."
+  },
+  {
+    "display_name": "Close Accounts - Fraud Related",
+    "description": "The customer is calling to close their account due to concerns related to fraud. They may want to discuss the specific issues that prompted their decision and ensure that all necessary precautions are taken during the closure process."
+  },
+  {
+    "display_name": "Close Accounts - Joint Related",
+    "description": "The customer is calling to discuss the closure of a joint account. They may need assistance in determining how to proceed with the closure, especially if both account holders need to agree on the decision or if there are specific considerations to address."
+  },
+  {
+    "display_name": "Close Accounts - Moving to other FI",
+    "description": "The customer is contacting us to close their accounts as they are transitioning to another financial institution. They may want to understand the necessary steps for closing their accounts and ensure that all their funds are properly transferred."
+  },
+  {
+    "display_name": "Close Accounts - No Branches",
+    "description": "The customer is contacting us to close their account because there are no branches. They may be seeking to understand the closure process and confirm that they can complete it without needing to visit a physical location."
+  },
+  {
+    "display_name": "Close Accounts - Not Using",
+    "description": "The customer is calling to discuss the closure of their account due to inactivity. They may want to confirm the process for closing the account or inquire about any potential fees or implications associated with the closure."
+  },
+  {
+    "display_name": "Close Accounts - PBR did not ask reason for closure",
+    "description": "The customer is calling to close their account and the agent did not inquire about their reasons for closure. They may want to confirm the status of the account and inquire about any necessary actions to complete the closure process."
+  },
+  {
+    "display_name": "Close Accounts - Rebrand",
+    "description": "The customer is reaching out to close their account due to a rebranding initiative. They may want to understand how the rebranding affects their account and express their decision to close it as a result of the changes."
+  },
+  {
+    "display_name": "Communication - Email",
+    "description": "The customer is calling to address an email they received. They may want to confirm the authenticity of the email, ask questions about the information provided, or discuss any actions they need to take in response to the email."
+  },
+  {
+    "display_name": "Communication - Letter",
+    "description": "The customer is contacting us regarding a letter they received. They may seek clarification on the information contained in the letter, request further details about the subject matter, or express concerns about the communication's implications."
+  },
+  {
+    "display_name": "Communication - Outbound Call",
+    "description": "The customer is reaching out to discuss an outbound call they received. They may want to clarify the purpose of the call, inquire about specific information provided during the conversation, or express concerns regarding the call's content or timing."
+  },
+  {
+    "display_name": "Communication - Text (SMS)",
+    "description": "The customer is inquiring about a text message they received. They may wish to understand the context of the message, seek clarification on any instructions provided, or report issues related to the message's content or delivery."
+  },
+  {
+    "display_name": "Complaint (CRM) Follow Up",
+    "description": "The customer is calling to follow up on a previously submitted complaint. They may want to check the status of their complaint resolution, seek clarification on the next steps in the process, or express any additional concerns related to their initial issue."
+  },
+  {
+    "display_name": "Complaints - Accessing Funds Complaints",
+    "description": "The customer is calling to express concerns regarding difficulties in accessing their funds. They may be experiencing issues with withdrawal limits, transaction holds, or other barriers preventing them from accessing their money."
+  },
+  {
+    "display_name": "Complaints - Alert Complaints",
+    "description": "The customer is reaching out to report issues related to alerts they receive. They may be dissatisfied with the frequency, accuracy, or relevance of the notifications sent to them."
+  },
+  {
+    "display_name": "Complaints - Application Status Complaints",
+    "description": "The customer is inquiring about the status of their application. They may want to understand the current progress, expected timelines, or any additional information required to move forward."
+  },
+  {
+    "display_name": "Complaints - Balance Inquiry Complaints",
+    "description": "The customer is calling to address concerns regarding their account balance inquiries. They may be confused about discrepancies in their balance or seeking clarification on recent transactions affecting their account."
+  },
+  {
+    "display_name": "Complaints - Bank Card Position Complaints",
+    "description": "The customer is contacting us to discuss issues related to the position of the accounts on their bank card. They may be experiencing problems with card usage, or have concerns about declined transactions."
+  },
+  {
+    "display_name": "Complaints - Behaviour Complaints - Chat",
+    "description": "The customer is expressing dissatisfaction with the behavior of a representative during a chat interaction. They may feel that their concerns were not addressed appropriately or that the service was unprofessional."
+  },
+  {
+    "display_name": "Complaints - Bill Complaints",
+    "description": "The customer is calling to raise concerns about a bill they have paid. They may be disputing the amount, seeking clarification on charges, or requesting adjustments refunds."
+  },
+  {
+    "display_name": "Complaints - Blocked Account Complaints",
+    "description": "The customer is calling to raise concerns regarding their account being blocked. They may want to understand the reasons for the block, the steps needed to resolve the issue, or the timeline for unblocking their account."
+  },
+  {
+    "display_name": "Complaints - Card Replacement Complaints",
+    "description": "The customer is contacting us to discuss issues related to the replacement of their card. They may be experiencing delays in receiving their new card or have concerns about the process involved in obtaining a replacement."
+  },
+  {
+    "display_name": "Complaints - Chat Complaints",
+    "description": "The customer is calling to report issues with their chat experience. They may feel that their questions were not adequately answered or that the interaction did not meet their expectations."
+  },
+  {
+    "display_name": "Complaints - Chatbot Complaints",
+    "description": "The customer is expressing dissatisfaction with the chatbot service. They may find the responses unhelpful, experience difficulties in navigating the system, or feel that their inquiries were not properly addressed."
+  },
+  {
+    "display_name": "Complaints - Chq Order Complaints",
+    "description": "The customer is calling to express dissatisfaction of their cheque order.\n\nThey may not happy about the delays in receiving their cheque order."
+  },
+  {
+    "display_name": "Complaints - Cif Merge Complaints",
+    "description": "The customer is calling to address concerns regarding the merging of their CIF records. They may want clarification on the process, implications for their accounts, or assistance with any resulting issues."
+  },
+  {
+    "display_name": "Complaints - Close Account Complaints",
+    "description": "The customer is contacting us to express concerns about the closure of their account. They may want to understand the reasons for the closure, inquire about any remaining balances, or discuss the process for closing their account."
+  },
+  {
+    "display_name": "Complaints - Closed for Cause Complaints",
+    "description": "The customer is reaching out to discuss their account being closed for cause. They may seek clarification on the reasons behind this decision and inquire about any potential recourse or next steps."
+  },
+  {
+    "display_name": "Complaints - Contact Details Complaints",
+    "description": "The customer is calling to address issues related to their contact details. They may want to update their information, report inaccuracies, or express concerns about how their details are being used."
+  },
+  {
+    "display_name": "Complaints - Credit Card Complaints",
+    "description": "The customer is expressing concerns regarding their credit card. They may be experiencing issues with billing, unauthorized charges, or seeking clarification on terms and conditions."
+  },
+  {
+    "display_name": "Complaints - Debit Card Complaints",
+    "description": "The customer is reaching out to discuss issues related to their debit card. They may be facing problems with transactions, card activation, or have concerns about unauthorized use."
+  },
+  {
+    "display_name": "Complaints - Deceased Complaints",
+    "description": "The customer is contacting us regarding issues related to a deceased account holder. They may seek guidance on the necessary steps to take, account closure, or handling of remaining balances."
+  },
+  {
+    "display_name": "Complaints - Divestiture Complaints",
+    "description": "The customer is calling to express concerns related to divestiture. They may want clarification on the process, implications for their accounts, or assistance with any resulting issues."
+  },
+  {
+    "display_name": "Complaints - Dormant Complaints",
+    "description": "The customer is reaching out to discuss issues related to a dormant account. They may want to understand the reasons for dormancy, inquire about reactivation, or seek assistance with accessing their funds."
+  },
+  {
+    "display_name": "Complaints - e-Transfer Complaints",
+    "description": "The customer is contacting us to report issues with e-Transfers. They may be experiencing delays, failed transactions, or have questions about the process and fees associated with e-Transfers."
+  },
+  {
+    "display_name": "Complaints - Foreign Exchange Complaints",
+    "description": "The customer is expressing concerns regarding foreign exchange transactions. They may want clarification on rates, fees, or issues related to currency conversion."
+  },
+  {
+    "display_name": "Complaints - Fraud Complaints",
+    "description": "The customer is calling to express dissatisfaction with how suspected fraud on their account was handled. They may be seeking assistance in addressing processes and timelines for an investigation."
+  },
+  {
+    "display_name": "Complaints - General Complaints",
+    "description": "The customer is reaching out to express general dissatisfaction with the bank's services. They may have various concerns that do not fit into specific categories and are seeking resolution or feedback."
+  },
+  {
+    "display_name": "Complaints - GMT Complaints",
+    "description": "The customer is contacting us regarding issues related to GMT transactions. They may want clarification on timing, processing, or discrepancies in their transactions."
+  },
+  {
+    "display_name": "Complaints - Government Benefit Complaints",
+    "description": "The customer is calling to discuss issues related to government benefits. They may have questions about deposits, eligibility, or discrepancies in the amounts received."
+  },
+  {
+    "display_name": "Complaints - IBP/Wire Complaints",
+    "description": "The customer is reaching out to express concerns regarding IBP or wire transfers. They may be experiencing delays, issues with transaction amounts, or have questions about the process."
+  },
+  {
+    "display_name": "Complaints - ID Complaints",
+    "description": "The customer is contacting us to address issues related to identification verification. They may be experiencing difficulties in providing the necessary documentation or have concerns about the process."
+  },
+  {
+    "display_name": "Complaints - Interest Rate Complaints",
+    "description": "The customer is calling to express concerns regarding interest rates on their accounts. They may want clarification on changes, comparisons to market rates, or seek assistance with related inquiries."
+  },
+  {
+    "display_name": "Complaints - Investigation Complaints",
+    "description": "The customer is reaching out to express dissatisfaction about an ongoing investigation related to their account. They may want updates on the status, clarification on the process, or express concerns about the handling of the investigation."
+  },
+  {
+    "display_name": "Complaints - ISBO/Newcomer Complaints",
+    "description": "The customer is contacting us to express concerns related to ISBO or newcomer services. They may be seeking assistance with integration, account setup, or have questions about available resources."
+  },
+  {
+    "display_name": "Complaints - IVR Complaints",
+    "description": "The customer is calling to report issues with the IVR system. They may find it difficult to navigate the options, experience long wait times, or feel that their inquiries are not being addressed."
+  },
+  {
+    "display_name": "Complaints - Joint Complaints",
+    "description": "The customer is reaching out to discuss issues related to a joint account. They may have concerns about account management, transaction disputes, or communication with co-owners."
+  },
+  {
+    "display_name": "Complaints - Letter Complaints",
+    "description": "The customer is calling to express dissatisfaction of the letter they are receiving."
+  },
+  {
+    "display_name": "Complaints - Loan Complaints",
+    "description": "The customer is calling to express dissatisfaction of their loan.\n\nThey may not happy about the interest rate being far too high."
+  },
+  {
+    "display_name": "Complaints - Marketing Complaints",
+    "description": "The customer is calling to express dissatisfaction with marketing communications. They may want to opt-out of promotional materials, report unwanted solicitations, or provide feedback on the content received."
+  },
+  {
+    "display_name": "Complaints - Mobile Wallet Complaints",
+    "description": "The customer is reaching out to discuss issues related to their mobile wallet. They may be experiencing difficulties with transactions, setup, or have questions about security features."
+  },
+  {
+    "display_name": "Complaints - Mortgage Complaints",
+    "description": "The customer is contacting us to express concerns regarding their mortgage. They may have questions about rates, payment issues, or seek clarification on terms and conditions."
+  },
+  {
+    "display_name": "Complaints - Mutual Fund Complaints",
+    "description": "The customer is reaching out to discuss issues related to mutual funds. They may have concerns about performance, fees, or seek assistance with their investment strategy."
+  },
+  {
+    "display_name": "Complaints - Name Change Complaints",
+    "description": "The customer is calling to express dissatisfaction of their name change."
+  },
+  {
+    "display_name": "Complaints - NSF Complaints",
+    "description": "The customer is contacting us to discuss issues related to non-sufficient funds (NSF). They may want clarification on fees, transaction declines, or seek assistance with managing their account balance."
+  },
+  {
+    "display_name": "Complaints - Online Banking/OTVC Complaints",
+    "description": "The customer is calling to report issues with online banking or OTVC services. They may be experiencing difficulties accessing their account, navigating the platform, or have concerns about security."
+  },
+  {
+    "display_name": "Complaints - Online Purchase Complaints",
+    "description": "The customer is reaching out to discuss issues related to online purchases. They may be experiencing problems with transactions, refunds, or have questions about the purchase process."
+  },
+  {
+    "display_name": "Complaints - Other Complaints",
+    "description": "The customer is contacting us with complaints that do not fall under any specific category listed. They may have unique concerns or issues that require attention and resolution."
+  },
+  {
+    "display_name": "Complaints - Overdraft Complaints",
+    "description": "The customer is expressing concerns regarding overdraft transactions. They may want clarification on fees, limits, or seek assistance with managing their account to avoid overdrafts."
+  },
+  {
+    "display_name": "Complaints - Payment Deferral Complaints",
+    "description": "The customer is reaching out to discuss issues related to payment deferrals. They may have questions about eligibility, terms, or seek assistance with the application process."
+  },
+  {
+    "display_name": "Complaints - PBR Behaviour Complaints",
+    "description": "The customer is contacting us to express concerns regarding behavior related to PBR services. They may feel that their needs were not adequately addressed or that the service was unsatisfactory."
+  },
+  {
+    "display_name": "Complaints - Pin Reset Complaints",
+    "description": "The customer is calling to report issues with resetting their PIN. They may be experiencing difficulties with the process or have concerns about security and access."
+  },
+  {
+    "display_name": "Complaints - PLC Complaints",
+    "description": "The customer is reaching out to discuss issues related to PLC services. They may have questions about terms, fees, or seek assistance with their account management."
+  },
+  {
+    "display_name": "Complaints - POA Complaints",
+    "description": "The customer is contacting us regarding issues related to Power of Attorney (POA) arrangements. They may seek clarification on the process, documentation requirements, or express concerns about account management."
+  },
+  {
+    "display_name": "Complaints - Product Development Complaints",
+    "description": "The customer is expressing concerns related to product development. They may want to provide feedback on existing products, suggest improvements, or inquire about upcoming offerings."
+  },
+  {
+    "display_name": "Complaints - Product Open Complaints",
+    "description": "The customer is reaching out to discuss issues related to opening a product. They may have questions about the application process, eligibility, or seek assistance with documentation."
+  },
+  {
+    "display_name": "Complaints - Promo Complaints",
+    "description": "The customer is contacting us to express dissatisfaction with promotional offers. They may have questions about terms, feel misled by the promotion, or seek clarification on eligibility."
+  },
+  {
+    "display_name": "Complaints - Rebrand Complaints",
+    "description": "The customer is reaching out to discuss concerns related to the recent rebranding. They may want to express dissatisfaction with changes, seek clarification on new policies, or provide feedback on the new branding."
+  },
+  {
+    "display_name": "Complaints - RGIC/GIC Complaints",
+    "description": "The customer is contacting us regarding issues related to RGIC or GIC products. They may have questions about rates, terms, or seek assistance with their investment options."
+  },
+  {
+    "display_name": "Complaints - RRSP Complaints",
+    "description": "The customer is reaching out to express concerns regarding their RRSP. They may have questions about contributions, withdrawals, or seek clarification on tax implications."
+  },
+  {
+    "display_name": "Complaints - Saving Account Complaint",
+    "description": "The customer is contacting us to discuss issues related to their savings account. They may have concerns about interest rates, fees, or seek assistance with account management."
+  },
+  {
+    "display_name": "Complaints - Secured Email Complaints",
+    "description": "The customer is reaching out to express concerns regarding secured email communications. They may have questions about security, delivery issues, or seek assistance with accessing their messages."
+  },
+  {
+    "display_name": "Complaints - Service Fee Complaints",
+    "description": "The customer is calling to express dissatisfaction with service fees. They may want clarification on specific charges, dispute fees, or seek assistance with fee waivers."
+  },
+  {
+    "display_name": "Complaints - SPLC Complaints",
+    "description": "The customer is contacting us regarding issues related to SPLC services. They may have questions about terms, fees, or seek assistance with their account management."
+  },
+  {
+    "display_name": "Complaints - Statement Complaints",
+    "description": "The customer is reaching out to express dissatisfaction to their account statements."
+  },
+  {
+    "display_name": "Complaints - Stop Payment Complaints",
+    "description": "The customer is calling to address issues related to stop payment requests. They may want to understand the process, inquire about fees, or express concerns about the effectiveness of the stop payment."
+  },
+  {
+    "display_name": "Complaints - Switch Complaints",
+    "description": "The customer is reaching out to discuss issues related to switching accounts or services. They may have questions about the process, express dissatisfaction with the transition, or seek assistance with any complications."
+  },
+  {
+    "display_name": "Complaints - Tax Receipt Complaints",
+    "description": "The customer is contacting us to express concerns regarding tax receipts. They may have questions about the accuracy, timing, or seek assistance with obtaining their receipts."
+  },
+  {
+    "display_name": "Complaints - Technical Issue - Chat Complaints",
+    "description": "The customer is calling to report technical issues encountered during a chat interaction. They may be experiencing difficulties with connectivity, response times, or have concerns about the chat platform's functionality."
+  },
+  {
+    "display_name": "Complaints - TFSA Complaints",
+    "description": "The customer is reaching out to express concerns regarding their TFSA. They may have questions about contributions, withdrawals, or seek clarification on tax implications."
+  },
+  {
+    "display_name": "Complaints - Third Party Complaints",
+    "description": "A third party company is calling to represent customer to complaint of services.\n\nThey may calling from other Financial institution to complain about why the funds still haven’t been received."
+  },
+  {
+    "display_name": "Complaints - Transaction Complaints",
+    "description": "The customer is calling to express concerns regarding specific transactions. They may want clarification on charges, report discrepancies, or seek assistance with transaction disputes."
+  },
+  {
+    "display_name": "Complaints - Transfer Complaints",
+    "description": "The customer is reaching out to discuss issues related to transfers. They may be experiencing delays, errors, or have questions about the transfer process and associated fees."
+  },
+  {
+    "display_name": "Complaints - Transfer In/Out Complaints",
+    "description": "The customer is contacting us to express concerns regarding transfers in or out of their account. They may want clarification on processing times, fees, or seek assistance with any issues encountered."
+  },
+  {
+    "display_name": "Complaints - Unable to Assist/ Chat Delegation",
+    "description": "The customer is calling to express dissatisfaction with being unable to receive assistance during a chat interaction. They may feel that their concerns were not adequately addressed or that they were improperly delegated to another representative."
+  },
+  {
+    "display_name": "Complaints - USD Savings Account Complaints",
+    "description": "The customer is calling to express dissatisfaction of their USD (US Dollar) savings account.\n\nThey may not happy about the interest rate of USD savings account."
+  },
+  {
+    "display_name": "Complaints - Validation Complaints",
+    "description": "The customer is calling to express dissatisfaction regarding validation processes.\n\nThey may be calling because Voice Verification never seems to work properly for the customer."
+  },
+  {
+    "display_name": "Complaints - Wait Time Complaints",
+    "description": "The customer is calling to express dissatisfaction with wait times experienced during their interaction. They may want to provide feedback on their experience or seek assistance with expediting their service."
+  },
+  {
+    "display_name": "Complaints - Wait Time Complaints - Chat",
+    "description": "The customer is reaching out to report issues with wait times during a chat interaction. They may feel that the response time was excessive or that their inquiries were not addressed promptly."
+  },
+  {
+    "display_name": "Complaints - Wait Time Complaints - CMI",
+    "description": "The customer is contacting us to express concerns regarding wait times experienced with CMI (CIBC Mortgages Inc) services. They may want to provide feedback on their experience or seek assistance with expediting their service."
+  },
+  {
+    "display_name": "Compliments",
+    "description": "The customer is reaching out to share positive feedback regarding their experience. They may want to express appreciation for exceptional service, highlight a specific interaction that stood out, or acknowledge the efforts of a particular team member."
+  },
+  {
+    "display_name": "Contact Centre Hours",
+    "description": "The customer is inquiring about the operating hours of the contact center. They may want to know the specific times when assistance is available or seek clarification on any changes to the usual hours of operation."
+  },
+  {
+    "display_name": "Contact Details Updates - Address",
+    "description": "The customer is contacting us to update their address on record. They may have recently moved and want to ensure that their account information is current, or they may need to correct an existing address that is inaccurate."
+  },
+  {
+    "display_name": "Contact Details Updates - Corrections",
+    "description": "The customer is calling to make partial change to their contact details other than a credit card account.\n\nThey may have their phone number, name on file that has one digit or letter wrong and they want to fix that digit or letter to make it correct."
+  },
+  {
+    "display_name": "Contact Details Updates - Email",
+    "description": "The customer is calling to update their email address linked to their account. They may have changed their email provider or want to ensure they receive important communications at a new address."
+  },
+  {
+    "display_name": "Contact Details Updates - Employment",
+    "description": "The customer is reaching out to update their employment information. They may have started a new job or changed their employment status and want to ensure that their account reflects this updated information."
+  },
+  {
+    "display_name": "Contact Details Updates - Phone Number",
+    "description": "The customer is calling to update their phone number to a whole different one on file of an account other than a credit card account."
+  },
+  {
+    "display_name": "Contact Details Updates - SIN",
+    "description": "The customer is reaching out to update their Social Insurance Number (SIN) associated with their account. They may need to correct an error in their existing SIN or provide a new number due to changes in their personal circumstances."
+  },
+  {
+    "display_name": "Contact Details Updates - Tax Residency",
+    "description": "The customer is calling to update their tax residency status. They may have moved to a different country or changed their residency status and need to ensure that their account complies with relevant tax regulations."
+  },
+  {
+    "display_name": "Contribution Limit Inquiry",
+    "description": "The customer is inquiring about their contribution limits. They may want to understand the maximum allowable contributions for their accounts, seek clarification on any changes to these limits, or verify their current contribution status."
+  },
+  {
+    "display_name": "Credit Card - Add Authorized User",
+    "description": "The customer is calling to add a person to their credit card account.\n\nThey may call to ask how to add second person."
+  },
+  {
+    "display_name": "Credit Card - Add Credit Card to Online Banking",
+    "description": "The customer is looking to add their credit card to their online banking account. They may want to understand the steps required to link their card for easy access to account information, or they could be seeking assistance with any technical issues during the process."
+  },
+  {
+    "display_name": "Credit Card - Balance Alerts",
+    "description": "The customer is calling to inquire about setting up balance alerts for their credit card. They may want to receive notifications when their balance reaches a certain threshold, or they could be seeking assistance with managing their alert preferences."
+  },
+  {
+    "display_name": "Credit Card - Balance Inquiry",
+    "description": "The customer is calling to inquire about their credit card balance. They may want to confirm the current balance, check recent transactions that have affected their balance, or understand how their payments have impacted their overall credit utilization."
+  },
+  {
+    "display_name": "Credit Card - Balance Transfer",
+    "description": "The customer is calling to inquire about balance transfer options for their credit card. They may want to understand the terms and fees associated with transferring balances from other accounts, or they could be seeking guidance on how to initiate a balance transfer."
+  },
+  {
+    "display_name": "Credit Card - Communication",
+    "description": "The customer is calling to discuss communications received related to their credit card account. They may want to update their contact information, inquire about the types of communications they receive, or express preferences for how they would like to be contacted."
+  },
+  {
+    "display_name": "Credit Card - Complaints",
+    "description": "The customer is contacting the bank to file a complaint regarding their credit card experience. They may want to express dissatisfaction with a specific transaction, service issue, or product feature, and seek resolution or clarification on the matter."
+  },
+  {
+    "display_name": "Credit Card - Debt Written Off",
+    "description": "The customer is calling to inquire about debt that has been written off related to their credit card. They may want to understand the implications of this action, discuss any remaining obligations, or seek guidance on how it affects their credit report."
+  },
+  {
+    "display_name": "Credit Card - Deceased",
+    "description": "The customer is reaching out regarding the account of a deceased individual. They may want to understand the process for handling the credit card account, inquire about outstanding balances, or seek guidance on how to close the account appropriately."
+  },
+  {
+    "display_name": "Credit Card - Flash/Tap",
+    "description": "The customer is calling to inquire about the flash or tap payment feature on their credit card. They may want to understand how to use this feature for contactless payments, or they could be seeking assistance with any issues related to tap transactions."
+  },
+  {
+    "display_name": "Credit Card - Form",
+    "description": "The customer is seeking assistance with a specific form related to their credit card account. They may want to understand how to complete the form, inquire about submission procedures, or ask for clarification on the information required."
+  },
+  {
+    "display_name": "Credit Card - Fraud Alerts",
+    "description": "The customer is reaching out to discuss fraud alerts related to their credit card account. They may want to understand how to set up alerts for suspicious activity, inquire about recent alerts they have received, or seek assistance with any concerns regarding potential fraud."
+  },
+  {
+    "display_name": "Credit Card - General Product Information",
+    "description": "The customer is seeking general information about credit card products. They may want to learn about the features, benefits, and terms associated with different credit card options, or they could be interested in understanding eligibility requirements and application processes."
+  },
+  {
+    "display_name": "Credit Card - Inquiry Card Limit",
+    "description": "The customer is calling to inquire about their credit card limit. They may want to confirm their current limit, understand how it was determined, or discuss options for increasing their credit limit based on their financial situation."
+  },
+  {
+    "display_name": "Credit Card - Inquiry Transaction - Right of Offset",
+    "description": "The customer is seeking clarification about the right of offset and how it applies to their credit card account. They may want to understand whether funds from other accounts can be used to cover credit card debt or inquire about a specific offset action that has occurred."
+  },
+  {
+    "display_name": "Credit Card - Insurance",
+    "description": "The customer is seeking information regarding insurance options associated with their credit card. They may want to understand the types of coverage available, inquire about the benefits of cardholder insurance, or discuss how to file a claim if needed."
+  },
+  {
+    "display_name": "Credit Card - International Access",
+    "description": "The customer is calling to ask about if their credit card can have international access."
+  },
+  {
+    "display_name": "Credit Card - Investigations (non-fraud)",
+    "description": "The customer is reaching out to discuss a non-fraud investigation related to their credit card account. They may want to understand the nature of the investigation, inquire about the timeline for resolution, or seek updates on the status of their case."
+  },
+  {
+    "display_name": "Credit Card - Limits Authorized User",
+    "description": "The customer is inquiring about the limits associated with an authorized user on their credit card account. They may want to understand how to set or adjust spending limits for the authorized user, or they could be seeking clarification on the implications of adding an authorized user to their account."
+  },
+  {
+    "display_name": "Credit Card - Mobile Wallet",
+    "description": "The customer is calling to ask about using their credit card with a mobile wallet. They may want to understand how to set up their card for mobile payments, inquire about compatibility with different mobile wallet services, or seek assistance with troubleshooting any issues."
+  },
+  {
+    "display_name": "Credit Card - Money Order",
+    "description": "The customer is calling to inquire about using their credit card for money orders. They may want to understand the process for purchasing a money order with their card, inquire about any associated fees, or seek assistance with a specific transaction."
+  },
+  {
+    "display_name": "Credit Card - Name Change",
+    "description": "The customer is reaching out to request a name change on their credit card account. They may want to understand the process for updating their name, inquire about the documentation required, or discuss any potential impacts on their account."
+  },
+  {
+    "display_name": "Credit Card - Overlimit Block",
+    "description": "The customer is reaching out to discuss an overlimit block on their credit card. They may want to understand why their card has been blocked due to exceeding the limit, add or remove the overlimit block, or they could be seeking information on how to resolve the issue and restore access."
+  },
+  {
+    "display_name": "Credit Card - Payment Deferral",
+    "description": "The customer is calling to inquire about options for deferring payments on their credit card. They may want to understand the eligibility criteria, discuss the terms of a payment deferral, or seek assistance with initiating the process."
+  },
+  {
+    "display_name": "Credit Card - Product Development",
+    "description": "The customer is calling to provide feedback or suggestions regarding credit card features or services. They may want to share ideas for improvement or inquire about upcoming changes to credit card offerings."
+  },
+  {
+    "display_name": "Credit Card - Rate Inquiry",
+    "description": "The customer is calling to inquire about the interest rates associated with their credit card. They may want to understand the current rates, ask about any promotional rates available, or discuss how their creditworthiness affects their interest rate."
+  },
+  {
+    "display_name": "Credit Card - Refund Inquiries",
+    "description": "The customer is reaching out to inquire about a refund related to their credit card transactions. They may want to understand the status of a pending refund, clarify the process for receiving a refund, or discuss any discrepancies in their account."
+  },
+  {
+    "display_name": "Credit Card - Remove Authorized User",
+    "description": "The customer is calling to request the removal of an authorized user from their credit card account. They may want to ensure that the authorized user no longer has access to the account or inquire about the implications of this change on their account management."
+  },
+  {
+    "display_name": "Credit Card - Stop Payment",
+    "description": "The customer is reaching out to request a stop payment on a transaction made with their credit card. They may want to understand the process for initiating a stop payment, inquire about any fees involved, or discuss the timeline for resolving the issue."
+  },
+  {
+    "display_name": "Credit Card - Transaction Limits",
+    "description": "The customer is inquiring about transaction limits associated with their credit card. They may want to understand the maximum amount they can charge in a single transaction, or they could be seeking information on daily or monthly spending limits."
+  },
+  {
+    "display_name": "Credit Card - Travel Notice",
+    "description": "The customer is calling to set up a travel notice for their credit card. They may want to inform the bank of their travel plans to avoid any disruptions in card usage while abroad, or they could be seeking guidance on how to ensure their card remains active during their travels."
+  },
+  {
+    "display_name": "Credit Card Blocked - Activated - Blocked reason unknown",
+    "description": "The customer is reaching out to understand why their activated credit card has been blocked without a clear reason. They may be looking for clarification on the circumstances surrounding the block, seeking assistance in resolving the issue, or wanting to know how to prevent similar occurrences in the future."
+  },
+  {
+    "display_name": "Credit Card Blocked - Blocked Status",
+    "description": "The customer is inquiring about the status of their blocked credit card. They may want to understand the reasons behind the block, check if it can be lifted, or seek information on any actions they need to take to resolve the issue."
+  },
+  {
+    "display_name": "Credit Card Blocked - Blocked to prevent unwanted efts",
+    "description": "The customer is calling to proactively place a block to prevent unwanted electronic funds transfers (EFTs). They may want to understand the preventive measures, explore how to safely lift it, or inquire about long-term safeguards against unauthorized transactions."
+  },
+  {
+    "display_name": "Credit Card Blocked - Divestiture",
+    "description": "The customer is calling to discuss the blocking of their credit card in relation to a divestiture. They may be seeking clarification on how this affects their account, what steps they need to take, or any implications for their credit card usage."
+  },
+  {
+    "display_name": "Credit Card Blocked - Fraud",
+    "description": "The customer is calling about a credit card account due to suspected fraud.\n\nThey may be worried that someone has accessed their credit card information and would like the card to be blocked, or they may be calling because their card is not working and has already been blocked by the fraud department."
+  },
+  {
+    "display_name": "Credit Card Blocked - Misplaced Card - Activation",
+    "description": "The customer is reaching out to activate a credit card that was previously reported as misplaced. They may need assistance with the activation process, clarification on any necessary steps, or information regarding the features of their new card."
+  },
+  {
+    "display_name": "Credit Card Blocked - Misplaced Card - Blocked",
+    "description": "The customer is calling to request that a block be placed on their credit card due to it being misplaced. They may want to confirm the status of the block, inquire about the process for obtaining a replacement card, or seek guidance on how to prevent unauthorized use of their account."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - Attempted to retain business",
+    "description": "The customer is calling to close their credit card account. The agent makes an effort to retain the customer."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - Client did not want to provide reason",
+    "description": "The customer is calling to cancel their credit card and has chosen not to provide a reason. They may simply wish to complete the process without further discussion."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - Closing whole portfolio",
+    "description": "The customer is reaching out to close their credit card and entire banking portfolio. They may be looking to consolidate their financial products, reduce their overall credit exposure, or transition to a different financial institution."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - Complaint",
+    "description": "The customer is calling to express dissatisfaction that has led to their decision to cancel their credit card. They may want to discuss specific issues they have encountered, such as service problems or unexpected fees, that have influenced their choice."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - Divested",
+    "description": "The customer is calling to as their credit card was cancelled due to being divested from the bank. They may be seeking clarification on how this affects their account, what steps they need to take, or any implications for their credit card usage."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - Fraud Related",
+    "description": "The customer is reaching out to cancel their credit card due to concerns related to fraud. They may have experienced unauthorized transactions or suspect that their account has been compromised, prompting them to take immediate action."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - Moving to other FI",
+    "description": "The customer is contacting us to cancel their credit card as they are moving to another financial institution. They may want to ensure that their accounts are closed properly to avoid any future charges or complications during the transition."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - No Branches",
+    "description": "The customer is reaching out to cancel their credit card due to the lack of physical branches. They may prefer in-person banking services and feel that the absence of local branches limits their ability to manage their account effectively."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - Not Using",
+    "description": "The customer is calling to cancel their credit card due to infrequent usage. They may feel that the card is no longer necessary for their financial needs or wish to simplify their accounts by eliminating unused credit options."
+  },
+  {
+    "display_name": "Credit Card Cancel/Close - PBR did not ask reason for closure",
+    "description": "The customer is calling to cancel or close their credit card, but the agent directly process the cancellation or closure without asking why the customer wanted to cancel or close their credit card account."
+  },
+  {
+    "display_name": "Credit Card Contact Details Updates - Address",
+    "description": "The customer is contacting us to update their address on file for their credit card account. They may have recently moved and want to ensure that their billing statements and correspondence are sent to the correct location."
+  },
+  {
+    "display_name": "Credit Card Contact Details Updates - Corrections",
+    "description": "The customer is contacting us to correct inaccurate personal contact information associated with their credit card account. This may include errors in their phone number, email, or mailing address, but excludes updates related to SIN, employment, or tax residency."
+  },
+  {
+    "display_name": "Credit Card Contact Details Updates - Email",
+    "description": "The customer is calling to update the email address associated with their credit card account. They may want to receive electronic statements or notifications at a new email address, or they could be experiencing issues with their current email."
+  },
+  {
+    "display_name": "Credit Card Contact Details Updates - Employment",
+    "description": "The customer is reaching out to update their employment information linked to their credit card account. They may need to provide details about a new employer or changes in their employment status for verification purposes."
+  },
+  {
+    "display_name": "Credit Card Contact Details Updates - Phone Number",
+    "description": "The customer is calling to update their phone number associated with their credit card account. They may want to ensure they receive important notifications or alerts, or they could be looking to correct an outdated contact number."
+  },
+  {
+    "display_name": "Credit Card Contact Details Updates - SIN",
+    "description": "The customer is reaching out to update their Social Insurance Number (SIN) linked to their credit card account. They may need to provide a new SIN for tax purposes or to ensure compliance with regulatory requirements."
+  },
+  {
+    "display_name": "Credit Card Contact Details Updates - Tax Residency",
+    "description": "The customer is calling to update their tax residency information related to their credit card account. They may need to clarify their residency status for tax reporting or compliance reasons."
+  },
+  {
+    "display_name": "Credit Card Fees - Interest",
+    "description": "The customer is calling to inquire about the interest fees associated with their credit card. They may want to understand how interest is calculated, ask about the current interest rate, or seek clarification on how to avoid accruing interest on their balance."
+  },
+  {
+    "display_name": "Credit Card Fees - Maintenance Fee",
+    "description": "The customer is contacting us to ask about the maintenance fee linked to their credit card. They may be looking for details on the fee structure, reasons for the charge, or options available to waive or reduce this fee."
+  },
+  {
+    "display_name": "Credit Card Fees - Non Sufficient Funds",
+    "description": "The customer is calling to address a non-sufficient funds (NSF) fee related to a payment made toward their credit card. They may want to understand why the payment was rejected, inquire about the fee amount, or seek advice on how to avoid NSF fees when making credit card payments."
+  },
+  {
+    "display_name": "Credit Card Fees - Overlimit Fee",
+    "description": "The customer is reaching out to discuss the overlimit fee applied to their credit card account. They may want to know the circumstances that lead to this fee, inquire about the amount charged, or seek guidance on how to avoid exceeding their credit limit in the future."
+  },
+  {
+    "display_name": "Credit Card Fraud/Disputes - Account Takeover",
+    "description": "The customer is calling to address concerns related to potential account takeover fraud involving their credit card. They may want to report unauthorized transactions, seek guidance on securing their account, or inquire about the dispute process for fraudulent charges."
+  },
+  {
+    "display_name": "Credit Card Fraud/Disputes - Investigation Update",
+    "description": "The customer is calling to request an update on an ongoing investigation related to their fraud dispute. They may want to know the current status of their case, inquire about any findings or actions taken, or seek clarification on the next steps in the investigation process."
+  },
+  {
+    "display_name": "Credit Card Fraud/Disputes - Phishing Calls",
+    "description": "The customer is reaching out to discuss phishing calls they have received. They may want to report suspicious phone calls that appear to be from the bank, seek advice on how to handle these calls, or inquire about steps to protect their personal information from potential fraud."
+  },
+  {
+    "display_name": "Credit Card Fraud/Disputes - Phishing Email",
+    "description": "The customer is contacting us regarding phishing emails they have encountered. They may wish to report these fraudulent emails, seek clarification on how to identify legitimate communications from the bank, or ask for guidance on what actions to take if they have already interacted with such emails."
+  },
+  {
+    "display_name": "Credit Card Fraud/Disputes - Third Party Compromise",
+    "description": "The customer is reaching out to report concerns that their credit card information may have been compromised through a third-party breach, such as a retailer or service provider. They may want to take preventive actions, monitor their account, or replace their card to avoid future misuse."
+  },
+  {
+    "display_name": "Credit Card Fraud/Disputes - True Name Fraud",
+    "description": "The customer is contacting to report a case of true name fraud, where their personal information was used by someone else to open a credit card account or obtain credit without their permission. They are seeking assistance in closing fraudulent accounts and protecting their identity from further misuse."
+  },
+  {
+    "display_name": "Credit Card Fraud/Disputes - Unauthorized Purchases/Withdraws",
+    "description": "The customer is calling to report unauthorized purchases or cash withdrawals made with their credit card. They may want to dispute specific charges they did not make, request a temporary card block or replacement, or inquire about reimbursement and fraud resolution procedures."
+  },
+  {
+    "display_name": "Credit Card GMT Support - AAF Block",
+    "description": "The customer is calling to discuss an AAF (Account Activity Fraud) block on their account for a GMT (Global Money Transfer) sent from their credit card. They may want to understand the implications of this block, inquire about the reasons behind it, or seek assistance in resolving the issue to restore normal account functionality."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Bank Requesting Additional Info",
+    "description": "The customer is contacting support because the recipient's bank is requesting additional information related to a transaction for a GMT (Global Money Transfer) sent from their credit card. They may want to understand what specific information is needed, seek assistance in providing the required details, or clarify the implications of this request on their transaction."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Beneficiary In Non-Receipt Of Funds",
+    "description": "The customer is calling to inquire about a situation where the beneficiary has not received funds for a GMT (Global Money Transfer) sent from their credit card. They may want to understand the reasons behind the non-receipt or seek assistance in resolving the issue to ensure the funds are delivered."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Cash Pick Up",
+    "description": "The customer is calling to gather information regarding cash pick-up options for a GMT (Global Money Transfer) sent from their credit card. They may want to understand the process for picking up cash, inquire about the locations available for pick-up, or seek clarification on any identification requirements."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Disputes",
+    "description": "The customer is contacting support to initiate a dispute regarding a transaction for a GMT (Global Money Transfer) sent from their credit card. They may want to report an unauthorized charge, contest a billing error, or seek clarification on the dispute process."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Follow Up On Disputes",
+    "description": "The customer is calling to follow up on a previously submitted dispute for a GMT (Global Money Transfer) sent from their credit card. They may be looking for updates on the status of their dispute, seeking additional information on the resolution timeline, or wanting to provide further details related to their case."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Foreign Exchange Rate",
+    "description": "The customer is reaching out to inquire about the foreign exchange rate applicable to their transaction for a GMT (Global Money Transfer) sent from their credit card. They may want to understand how the rate is determined, seek clarification on any fees associated with currency conversion, or inquire about the rate at the time of their transaction."
+  },
+  {
+    "display_name": "Credit Card GMT Support - GMT Status",
+    "description": "The customer is seeking information regarding the status of their GMT transaction sent from their credit card. They may want to check if the transaction has been processed, inquire about any delays, or understand the expected timeline for completion."
+  },
+  {
+    "display_name": "Credit Card GMT Support - How To Send",
+    "description": "The customer is seeking guidance on the process of sending funds for a GMT (Global Money Transfer) sent from their credit card. They may want to clarify the steps involved, inquire about the necessary information required for the transaction, or understand the different methods available for sending funds."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Incorrect Beneficiary Information. Recall Requested",
+    "description": "The customer is reaching out to address an issue with incorrect beneficiary information and is requesting a recall of the transaction for a GMT (Global Money Transfer) sent from their credit card. They may want to stop the payment from being processed, understand the process for recalling the transaction, or learn how to update the beneficiary details."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Other Sending Errors",
+    "description": "The customer is calling to discuss sending errors that do not fall under the specific categories of recipient errors or AAF blocks for a GMT (Global Money Transfer) sent from their credit card. They may want to report a technical issue, platform malfunction, or a system-related error and seek assistance in resolving it."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Receipient Sending Errors",
+    "description": "The customer is reaching out to report errors encountered while sending funds to a recipient for a GMT (Global Money Transfer) sent from their credit card. They may want to clarify the nature of the errors, seek troubleshooting assistance, or inquire about alternative methods for completing the transaction. This topic is specific to recipient-related issues, such as incorrect contact or bank details."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Request Reason For Rejection",
+    "description": "The customer is inquiring about the reason for a transaction rejection for a GMT (Global Money Transfer) sent from their credit card. They may want to understand the specific issues that led to the rejection or seek guidance on how to rectify the situation for future transactions."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Requesting POP (Proof of Payment)",
+    "description": "The customer is calling to request proof of payment for a transaction for a GMT (Global Money Transfer) sent from their credit card. They may need this documentation for their records, to confirm that a payment was successfully processed, or to provide evidence for a dispute."
+  },
+  {
+    "display_name": "Credit Card GMT Support - Timelines",
+    "description": "The customer is calling to inquire about the timelines associated with their transactions for a GMT (Global Money Transfer) sent from their credit card. They may want to understand how long it typically takes for funds to be sent or received, or seek clarification on the processing times for specific types of transactions."
+  },
+  {
+    "display_name": "Credit Card Limit - Decrease",
+    "description": "The customer is reaching out to request a decrease in their credit card limit. They may want to manage their spending more effectively, reduce the risk of accumulating debt, or align their credit limit with their current financial situation."
+  },
+  {
+    "display_name": "Credit Card Limit - Increase",
+    "description": "The customer is calling to inquire about increasing their credit card limit. They may be looking to enhance their purchasing power for upcoming expenses or seeking to improve their credit utilization ratio for better credit health."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Cancel Application",
+    "description": "The customer is contacting us to request the cancellation of their credit card application. They may want to understand the implications of canceling their application or inquire about the process for doing so."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Card Activation",
+    "description": "The customer is calling to inquire about the activation of their credit card. They may want to confirm whether their card has been successfully activated or seek assistance with the activation process if they are experiencing difficulties."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Confirming Account Activation/Approved",
+    "description": "The customer is calling to confirm whether their credit card application has been approved and if their account is fully active. They may be checking for final confirmation before attempting to use the card."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Corrections/Credit Bureau Mismatches",
+    "description": "The customer is calling to address corrections or mismatches related to their credit bureau information. They may need assistance in resolving discrepancies or updating their information to ensure accurate reporting."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Declined",
+    "description": "The customer is reaching out to discuss the decline of their credit card application. They may want to understand the reasons for the decline or seek advice on how to improve their chances for future applications."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Expired Application",
+    "description": "The customer is reaching out regarding an expired credit card application. They may want to understand the implications of the expiration or inquire about the process for reapplying."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Fraud/Fraud Review",
+    "description": "The customer is calling to address concerns related to potential fraud or a fraud review on their new credit card or application. They may want to report suspicious activity or seek clarification on the steps being taken to investigate their account."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - ID",
+    "description": "The customer is contacting us to address issues related to their identification verification. They may need clarification on the documents required for ID verification or wish to provide additional information to complete the process."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Income Issues/Questions",
+    "description": "The customer is calling to discuss concerns related to their reported income. They may have questions about how their income is evaluated or need assistance in providing updated income information for their application."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Safescan / ID Alert",
+    "description": "The customer is contacting us in response to a Safescan or ID alert triggered during the application process. They may seek clarification on why the alert was generated and what steps are needed to resolve the flagged issue."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Secure Email Sent",
+    "description": "The customer is calling to follow up on a recently applied credit card account, during the call, a secure email was sent to customer by agent."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Signature Card",
+    "description": "The customer is reaching out to discuss their signature card for a new credit card application. They may have questions regarding the features and benefits of the card or need assistance with the application process for obtaining one."
+  },
+  {
+    "display_name": "Credit Card Product Open Follow Ups - Timeline Issues/Questions",
+    "description": "The customer is calling to follow up with a recently applied credit card product application and they have issues or questions related to Timeline."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Asking For Availiable Offers",
+    "description": "The customer is inquiring about available promotional offers for credit cards. They may want to understand the current promotions, compare different offers, or seek clarification on eligibility requirements for specific deals."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Campaign End Date",
+    "description": "The customer is seeking information about the end date of a promotional campaign. They may want to know how long the offer will be available or inquire about any upcoming changes to the promotion."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Client Enrolled/Called To Accept Offer",
+    "description": "The customer is calling to confirm their enrollment in a promotional offer. They may want to verify the details of the offer they accepted or inquire about the next steps to take advantage of the promotion."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Confirming Enrollment",
+    "description": "The customer is looking to confirm their enrollment in a promotional offer. They may want to ensure that their application was processed correctly or verify the details of the offer they are enrolled in."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Eligibility",
+    "description": "The customer is calling to ask agent about if they are qualified for applying a specific promotional offer of a credit card account."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Error (Example - Refer a friend error when trying to apply online)",
+    "description": "The customer is reporting an error encountered while trying to apply for a promotional offer online. They may seek assistance in resolving the issue or want to understand why the error occurred during their application process."
+  },
+  {
+    "display_name": "Credit Card Promo Support - How/When Is The Payout Deposited",
+    "description": "The customer is calling to ask about the timing and method of payout for a promotional offer. They may want to understand when they can expect to receive their payout or inquire about the process for deposit."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Online Offer Page",
+    "description": "The customer is calling to inquire about the online offer page for promotional deals. They may want to understand how to navigate the page, find specific offers, or clarify any details presented on the site."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Online Referral Link",
+    "description": "The customer is inquiring about the online referral link for a promotional offer. They may want to understand how to access the link, share it with others, or clarify any related terms and conditions."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Pay Out Not Received",
+    "description": "The customer is reaching out to report that they have not received their payout from a promotional offer. They may want to understand the reasons for the delay or seek assistance in resolving the issue to ensure they receive their payout."
+  },
+  {
+    "display_name": "Credit Card Promo Support - PBR Initiated Conversation",
+    "description": "The agent has proactively advised the client of a credit card offer they qualify for. They may have questions regarding the information provided during the call or seek clarification on specific promotional details discussed."
+  },
+  {
+    "display_name": "Credit Card Promo Support - Promo Code",
+    "description": "The customer is calling to ask about a promotional code they received. They may want to know how to apply the code, verify its validity, or inquire about any specific offers associated with it."
+  },
+  {
+    "display_name": "Credit Card Replacements and Inquiries - Card Delivery Timelines",
+    "description": "The customer is calling to inquire about the delivery timelines for their replacement credit card. They may want to know when to expect their new card to arrive or seek clarification on any delays in the delivery process."
+  },
+  {
+    "display_name": "Credit Card Replacements and Inquiries - Damaged",
+    "description": "The customer is reaching out to address a damaged credit card. They may be looking to request a replacement card due to physical wear and tear or inquire about the process for obtaining a new card when their current one is no longer functional."
+  },
+  {
+    "display_name": "Credit Card Replacements and Inquiries - Did not Receive Replacement",
+    "description": "The customer is reaching out because they have not received their replacement credit card. They may want to confirm whether the card was sent, inquire about the status of the delivery, or discuss any issues that may have arisen during the replacement process."
+  },
+  {
+    "display_name": "Credit Card Replacements and Inquiries - Expired",
+    "description": "The customer is inquiring about their expired credit card. They may want to understand the process for receiving a new card, check the status of their replacement, or confirm any changes to their account that may occur due to the expiration."
+  },
+  {
+    "display_name": "Credit Card Replacements and Inquiries - Fraud",
+    "description": "The customer is contacting us regarding potential fraudulent activity on their credit card. They may want to report unauthorized transactions, seek guidance on how to protect their account, or request a replacement card to mitigate further risks."
+  },
+  {
+    "display_name": "Credit Card Replacements and Inquiries - Lost/Stolen",
+    "description": "The customer is calling to report a lost or stolen credit card. They may want to request an immediate replacement card to prevent unauthorized transactions or inquire about the steps to secure their account following the loss."
+  },
+  {
+    "display_name": "Credit Card Rewards - Reward Calculation",
+    "description": "The customer is calling to inquire about how their credit card rewards are calculated. They may want to understand the specific criteria used to determine their reward points or seek clarification on any recent changes to the rewards program that could affect their earnings."
+  },
+  {
+    "display_name": "Credit Card Rewards - Reward Payout",
+    "description": "The customer is reaching out to get information regarding the payout of their credit card rewards. They may be interested in knowing when they can expect to receive their rewards, the process for redeeming them, or any potential limitations on how rewards can be used."
+  },
+  {
+    "display_name": "Credit Card Statement - Statement Preferences",
+    "description": "The customer is calling to discuss their preferences regarding credit card statements. They may want to update their delivery method, such as switching between electronic and paper statements, or they could be looking to change the frequency of their statements to better suit their needs."
+  },
+  {
+    "display_name": "Credit Card Statement - Statement Questions",
+    "description": "The customer is reaching out to ask questions related to their credit card statement. They may seek clarification on specific charges, inquire about the breakdown of transactions, or request assistance in understanding any fees or rewards reflected in their statement."
+  },
+  {
+    "display_name": "Credit Card Support - PIN Resets",
+    "description": "The customer is calling to request assistance with resetting their credit card PIN. They may need help due to forgetting their current PIN, experiencing issues with their existing PIN, or wanting to change their PIN for security reasons."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - Auto Pay Inquiries",
+    "description": "The customer is calling to ask about auto pay settings for their credit card. They may want to set up or modify their auto pay preferences, inquire about payment schedules, or confirm the details of upcoming automatic payments."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - Cash Advance Transactions",
+    "description": "The customer is seeking assistance with cash advance transactions on their credit card. They may want to understand the fees associated with cash advances, inquire about limits, or ask for help with a specific cash advance transaction."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - Credit Transactions",
+    "description": "The customer is reaching out to discuss credit transactions on their account. They may want to clarify the details of a refund or reversed transaction, ask about the status of a credit applied to their account, or understand how credit adjustments are reflected in their balance."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - Debit Transactions",
+    "description": "The customer is reaching out to discuss debit transactions. They may be referring to transactions that appear as debits on their statement and want to understand the details of a charge, clarify how such transactions are categorized, or resolve issues with a charge that didn't process as expected."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - Moving Funds",
+    "description": "The customer is calling to inquire about moving funds related to their credit card. They may want to understand the process for transferring balances, ask about fees associated with moving funds, or seek assistance with a specific transfer request."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - NSF Transactions",
+    "description": "The customer is contacting support regarding non-sufficient funds (NSF) transactions on their credit card. They may want to understand the implications of NSF charges, inquire about how to avoid future NSF issues, or seek clarification on a specific NSF transaction."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - Online Purchase",
+    "description": "The customer is reaching out regarding an online purchase made with their credit card. They may be seeking assistance with a transaction that did not go through, requesting details about a charge, or needing help with a refund or return process."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - Past Transaction Inquiries",
+    "description": "The customer is calling to inquire about past transactions on their credit card. They may want to review specific charges, request copies of transaction receipts, or seek clarification on any discrepancies in their transaction history."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - Payment Inquiries",
+    "description": "The customer is calling to inquire about payments related to their credit card transactions. They may want to confirm the status of a recent payment, ask about payment processing times, or clarify any discrepancies in their payment history."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - POS Transactions",
+    "description": "The customer is contacting support to discuss point-of-sale (POS) transactions made with their credit card. They may want to report an issue with a recent in-store transaction, inquire about a charge that appears incorrect, or ask for help understanding how POS transactions are reflected on their account."
+  },
+  {
+    "display_name": "Credit Card Transaction Support - Pre-Auth Transaction Inquiries",
+    "description": "The customer is contacting support regarding pre-authorization transactions on their credit card. They may want to understand how pre-authorizations work, inquire about pending holds on their account, or seek assistance with a specific pre-authorization issue."
+  },
+  {
+    "display_name": "Creditor Insurance Support",
+    "description": "The customer is reaching out for assistance with their creditor insurance. They may want to inquire about coverage details, understand the claims process, or seek clarification on policy terms and conditions."
+  },
+  {
+    "display_name": "Cryptocurrency Inquiries",
+    "description": "The customer is calling to seek information about cryptocurrency services offered. They may want to understand the process for buying or selling cryptocurrencies, inquire about the security measures in place for transactions, or ask for guidance on how to manage their cryptocurrency holdings."
+  },
+  {
+    "display_name": "Data Breach",
+    "description": "The customer is calling to inquire about a potential data breach affecting their information. They may want to understand the nature of the breach, seek guidance on protective measures they should take, or request updates on the bank's response and any necessary actions they need to follow."
+  },
+  {
+    "display_name": "Debt Written Off",
+    "description": "The customer is inquiring about the status of a debt that has been written off. They may want to understand the implications of this action on their credit report, seek clarification on any remaining obligations, or discuss potential options for addressing the written-off debt."
+  },
+  {
+    "display_name": "Deceased Notification",
+    "description": "The customer is calling to report the passing of an account holder. They may seek guidance on the necessary steps to manage the account following the death, or they could be looking for information on how to access relevant documentation and support services during this difficult time."
+  },
+  {
+    "display_name": "Defer Credit Payment",
+    "description": "The customer is inquiring about the process to defer their credit payment. They may want to understand the eligibility criteria for deferral, explore the potential impact on their account, or seek clarification on the duration and terms of the payment deferral."
+  },
+  {
+    "display_name": "Direct Deposit Transaction Inquiry",
+    "description": "The customer is calling to inquire about a direct deposit transaction. They may want to confirm the status of a recent deposit, seek clarification on the timing of future deposits, or address any discrepancies they have noticed in their account related to direct deposits."
+  },
+  {
+    "display_name": "Dispute EFT",
+    "description": "The customer is calling to address a dispute related to an electronic funds transfer. They may want to inquire about the process for disputing a transaction, seek clarification on the status of their dispute, or request assistance in resolving an unauthorized charge."
+  },
+  {
+    "display_name": "Dormant Account Activations - Client will complete the transfer",
+    "description": "The customer is calling to activate a dormant account and agrees to complete the transfer on their own. They may need assistance with the process, have questions about the necessary steps, or seek guidance on any specific requirements for executing the transfer."
+  },
+  {
+    "display_name": "Dormant Account Activations - PBR completes a manual transfer of funds",
+    "description": "The customer is reaching out to activate a dormant account and the agent completes a transfer between the clients account. They may be looking for confirmation of the transaction, details regarding the amount transferred, or any potential fees associated with the transfer."
+  },
+  {
+    "display_name": "Dormant Account Activations - PBR completes a Transfer To Other Customer request",
+    "description": "The customer is calling to activate a dormant account and the agent completes a request to move a penny in and back out of the account. They may want to confirm that the timeline on when the account will be activated."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Receive - Auto-Deposit",
+    "description": "The customer is calling about receiving e-Transfers through the auto-deposit feature. They may want to confirm whether an e-Transfer has been automatically deposited into their account or inquire about setting up or modifying auto-deposit settings."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Receive - Blocked By NRM",
+    "description": "The customer is calling because they are unable to receive an e-Transfer due to a block by the NRM (National Risk Monitoring, Account Activity Fraud) system. They may want to understand why the transfer was blocked or seek assistance in resolving the issue to access the funds."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Receive - Errors/Investigations",
+    "description": "The customer is reporting an issue with receiving an e-Transfer and is seeking support for resolving an error or initiating an investigation. They may have received an error message or believe there is a technical issue or delay."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Receive - E-Transfer History",
+    "description": "The customer is calling to review the history of received e-Transfers. They may want a list of past incoming transfers, confirm receipt of a specific transfer, or check for discrepancies in their transaction records."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Receive - Fraud (Scams, Kijiji etc.)",
+    "description": "The customer is contacting the bank regarding concerns of potential fraud related to an incoming e-Transfer. They may suspect they are being scammed or may have received a suspicious transfer tied to an online transaction or classified listing."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Receive - How To Receive",
+    "description": "The customer is looking for guidance on how to receive an e-Transfer. They may need help accepting the funds through their email or phone number, or are unsure how to complete the deposit process."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Receive - Timeline",
+    "description": "The customer is inquiring about the expected timeline for receiving an e-Transfer. They may want to know when the funds will be available in their account or whether there are any delays affecting the transfer."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Add/Edit/Remove Contacts",
+    "description": "The customer is calling to manage their list of e-Transfer contacts. They may want to add a new recipient, update an existing contact's information, or remove someone from their contact list."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Blocked By NRM",
+    "description": "The customer is calling because their attempt to send an e-Transfer was blocked by the NRM (National Risk Monitoring, Account Activity Fraud) system. They may want to understand the reason for the block or receive guidance on how to proceed with the transfer."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Email Reminder",
+    "description": "The customer is asking about sending a reminder to the recipient of an e-Transfer. They may want to resend the notification email or prompt the recipient to deposit the funds."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - EMT Profile (update own email address, preference on how to receive notifications)",
+    "description": "The customer is calling to update their e-Transfer profile information. They may want to change their email address or phone number associated with e-Transfers, or modify their notification preferences for sent transfers."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Errors/Investigations",
+    "description": "The customer is reporting an issue with an e-Transfer they sent and is seeking support to resolve the problem or initiate an investigation. They may have experienced an error during the sending process or a failed transaction."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - E-Transfer History",
+    "description": "The customer is calling to review their history of sent e-Transfers. They may want to confirm whether a past transfer was completed or examine their transaction records for a specific transfer."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - E-Transfer Status (Confirming status of transfer, not how long it will take)",
+    "description": "The customer is checking the current status of an e-Transfer they sent. They may want to confirm if the transfer is pending, deposited, or declined, regardless of the time it takes to complete."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Fees",
+    "description": "The customer is inquiring about fees associated with sending or stopping an e-Transfer. They may want to know the cost per transfer, whether fees vary by amount, or if they are eligible for fee waivers."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Fraud (Scams, Kijiji etc.)",
+    "description": "The customer is reporting a fraud concern related to an e-Transfer they sent. They may believe they were scammed during an online transaction or sent money to a fraudulent recipient."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - How To Reclaim/Stop payment",
+    "description": "The customer is seeking help to stop or reclaim an e-Transfer they have sent. They may want to cancel a pending transfer or recover funds from a transfer that has not yet been deposited by the recipient."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - How To Send",
+    "description": "The customer is seeking instructions on how to send an e-Transfer. They may be unfamiliar with the process or want to confirm the correct steps for entering recipient information and completing the transfer."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Limit",
+    "description": "The customer is inquiring about the sending limit for e-Transfers. They may want to confirm their current limit or understand how limits apply to their recent or upcoming transfer activity."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Recurring",
+    "description": "The customer is calling about setting up or managing recurring e-Transfers. They may want to schedule repeated transfers for regular payments or cancel an existing recurring setup."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Request To Increase Limit",
+    "description": "The customer is calling to request an increase in their e-Transfer sending limit. They may want to make a larger transfer than their current limit allows or inquire about eligibility for a limit adjustment."
+  },
+  {
+    "display_name": "e-Transfer Inquiries Send - Timeline",
+    "description": "The customer is calling to ask how long it will take for an e-Transfer they sent to be received. They may want to confirm whether the transfer has been processed and when the recipient will get the funds."
+  },
+  {
+    "display_name": "Flash/Tap",
+    "description": "The customer is inquiring about the Flash/Tap feature for their transactions. They may want to understand how to enable or disable this feature, seek assistance with troubleshooting issues related to its use, or ask about the security measures in place for contactless payments."
+  },
+  {
+    "display_name": "Foreign Exchange",
+    "description": "The customer is inquiring about foreign exchange services. They may want to understand the current exchange rates, explore options for currency conversion, or seek information on international money transfers."
+  },
+  {
+    "display_name": "Form - Automatic Payment Form (EFT, PAD)",
+    "description": "The customer is calling to request information about the automatic payment form for electronic funds transfer or pre-authorized debit. They may be looking to establish automatic payments for their bills or seeking assistance with modifying their current payment arrangements."
+  },
+  {
+    "display_name": "Form - Direct Deposit Form",
+    "description": "The customer is reaching out to obtain or submit a direct deposit form. They may want to set up direct deposit for their payments or inquire about the process for changing their existing direct deposit information."
+  },
+  {
+    "display_name": "Form - Letter",
+    "description": "The customer is calling request a letter from the bank. They may want to understand the specific information that can to be included, the fees associated and the timelines for receiving the letter."
+  },
+  {
+    "display_name": "Form - Void Cheque",
+    "description": "The customer is contacting to request a void cheque for their banking needs. They may need this document to set up direct deposits or automatic payments, or they could be looking for guidance on how to properly void a cheque for their records."
+  },
+  {
+    "display_name": "Fraud - 3rd Party Compromise",
+    "description": "The customer is reaching out to discuss a potential compromise involving a third party. They may be concerned about their personal information being exposed through a data breach or want to understand the implications for their own accounts and how to mitigate risks."
+  },
+  {
+    "display_name": "Fraud - Account Takeover",
+    "description": "The customer is calling to report a potential account takeover. They may be concerned that unauthorized individuals have gained access to their account or are seeking assistance in securing their account after noticing suspicious activity."
+  },
+  {
+    "display_name": "Fraud - Investigation Update",
+    "description": "The customer is contacting us to request an update on an ongoing fraud investigation. They may want to know the current status of their case, inquire about any findings, or understand the next steps in the investigation process."
+  },
+  {
+    "display_name": "Fraud - Phishing Calls",
+    "description": "The customer is reaching out to discuss phishing calls they have received. They may want to report these calls, seek advice on how to handle them, or inquire about steps to protect their personal information from potential scams."
+  },
+  {
+    "display_name": "Fraud - Phishing Email",
+    "description": "The customer is contacting us regarding phishing emails they have encountered. They may wish to report the email as fraudulent, seek guidance on how to identify such scams, or ask for assistance in securing their email account."
+  },
+  {
+    "display_name": "Fraud - True Name Fraud",
+    "description": "The customer is calling to report an instance of true name fraud. They may be seeking assistance in addressing fraudulent accounts opened in their name or looking for guidance on how to protect their identity moving forward."
+  },
+  {
+    "display_name": "Fraud - Unauthorized Purchases/Withdraws",
+    "description": "The customer is calling to report unauthorized purchases or withdrawals from their account. They may want to dispute specific transactions, seek clarification on how to recover lost funds, or inquire about the process for investigating these unauthorized activities."
+  },
+  {
+    "display_name": "Funds Not Cleared",
+    "description": "The customer is inquiring about the status of their funds that have not yet cleared. They may want to understand the reasons for the delay, seek clarification on the expected timeline for clearance, or confirm if any actions are needed on their part to expedite the process."
+  },
+  {
+    "display_name": "General Product Information",
+    "description": "The customer is calling to obtain information about the bank's products and services. They may be interested in understanding the features and benefits of specific offerings, or they could be seeking clarification on eligibility requirements and application processes."
+  },
+  {
+    "display_name": "Gift Cards",
+    "description": "The customer is inquiring about gift card options and related services. They may want to know how to purchase a gift card, check the balance on an existing card, or understand the terms and conditions associated with gift card usage."
+  },
+  {
+    "display_name": "GMT Support - AAF Block",
+    "description": "The customer is calling to discuss an AAF (Account Activity Fraud) block that has been placed on their GMT (Global Money Transfer) sent from one of their bank accounts. They may want to understand the implications of this block, the reasons behind it, or the steps required to resolve the issue."
+  },
+  {
+    "display_name": "GMT Support - Bank Requesting Additional Info",
+    "description": "The customer is contacting support because the recipient's bank is requesting additional information related to a GMT (Global Money Transfer) sent from one of their bank accounts. They may want to understand what specific information is needed and how to provide it to facilitate the processing of their transaction."
+  },
+  {
+    "display_name": "GMT Support - Beneficiary In Non-Receipt Of Funds",
+    "description": "The customer is calling to inquire about a beneficiary who has not received funds as expected for a GMT (Global Money Transfer) sent from one of their bank accounts. They may want to understand the reasons for the delay or seek assistance in resolving the issue to ensure the funds are delivered promptly."
+  },
+  {
+    "display_name": "GMT Support - Cash Pick Up",
+    "description": "The customer is reaching out to inquire about the cash pick-up process for a GMT (Global Money Transfer) sent from one of their bank accounts. They may have questions regarding the locations available for pick-up, the identification required, or the steps involved in retrieving the funds."
+  },
+  {
+    "display_name": "GMT Support - Disputes",
+    "description": "The customer is contacting support to discuss a dispute related to a GMT (Global Money Transfer) sent from one of their bank accounts. They may want to report an issue, seek clarification on the dispute process, or inquire about the status of an existing dispute."
+  },
+  {
+    "display_name": "GMT Support - Follow Up On Disputes",
+    "description": "The customer is calling to follow up on a previously submitted dispute for a GMT (Global Money Transfer) sent from one of their bank accounts. They may be looking for updates on the resolution process, additional information regarding their case, or clarification on any outstanding issues."
+  },
+  {
+    "display_name": "GMT Support - Foreign Exchange Rate",
+    "description": "The customer is calling to ask about the foreign exchange rate applicable to a GMT (Global Money Transfer) sent from one of their bank accounts. They may want to understand how the rate is determined, inquire about any fluctuations, or seek advice on the best time to send funds based on current rates."
+  },
+  {
+    "display_name": "GMT Support - GMT Status",
+    "description": "The customer is seeking information regarding the status of their GMT transaction. They may want to check on the progress of their funds, inquire about any delays, or confirm that the transaction is being processed as expected."
+  },
+  {
+    "display_name": "GMT Support - How To Send",
+    "description": "The customer is seeking guidance on the process of sending funds for a GMT (Global Money Transfer) from one of their bank accounts. They may have questions about the steps involved, the necessary information required, or the different methods available for completing the transaction."
+  },
+  {
+    "display_name": "GMT Support - Incorrect Beneficiary Information. Recall Requested",
+    "description": "The customer is reaching out to address an issue with incorrect beneficiary information and has requested a recall of a GMT (Global Money Transfer) sent from one of their bank accounts. They may want to clarify the correct details or understand the process for reversing the transaction."
+  },
+  {
+    "display_name": "GMT Support - Other Sending Errors",
+    "description": "The customer is calling to report sending issues not caused by recipient-related data for a GMT (Global Money Transfer) sent from one of their bank accounts. They may be experiencing technical errors, system delays, or unknown issues and require assistance in identifying and resolving them."
+  },
+  {
+    "display_name": "GMT Support - Receipient Sending Errors",
+    "description": "The customer is experiencing issues related to sending transactions through the GMT system. They may be seeking assistance to resolve specific recipient errors, or they could be looking for guidance on how to correct any information that may be causing these sending issues."
+  },
+  {
+    "display_name": "GMT Support - Request Reason For Rejection",
+    "description": "The customer is inquiring about the reason for rejection for a GMT (Global Money Transfer) sent from one of their bank accounts. They may want to understand the specific issues that led to the rejection and seek guidance on how to rectify the situation for future transactions."
+  },
+  {
+    "display_name": "GMT Support - Requesting POP (Proof of Payment)",
+    "description": "The customer is calling to request proof of payment for a GMT (Global Money Transfer) sent from one of their bank accounts. They may need this documentation for their records, to confirm that a payment was successfully processed, or to provide evidence for a dispute."
+  },
+  {
+    "display_name": "GMT Support - Timelines",
+    "description": "The customer is inquiring about the timelines associated with their GMT (Global Money Transfer) sent from one of their bank accounts. They may want to understand how long it typically takes for funds to be sent or received, or seek clarification on any specific timeframes relevant to their situation."
+  },
+  {
+    "display_name": "Government Benefit",
+    "description": "The customer is inquiring about government benefits deposited to their account. They may be looking to confirm dates, amounts or if a deposit had been made."
+  },
+  {
+    "display_name": "Hang Up (Beginning of Call)",
+    "description": "The customer is experiencing an issue that has led them to disconnect the call early. They may be seeking clarification on the call process, or they could be encountering technical difficulties that prevent them from continuing the conversation."
+  },
+  {
+    "display_name": "Home Buyers Plan",
+    "description": "The customer is inquiring about the Home Buyer's Plan and its benefits. They may want to understand eligibility requirements, the process for accessing funds, or how to utilize the plan for their home purchase."
+  },
+  {
+    "display_name": "Inquiry CIBC",
+    "description": "The customer is reaching out to gather information related to CIBC banking services. They may have questions about product offerings, seek clarification on policies, or require assistance with specific banking procedures, these customers would be referred to contact CIBC."
+  },
+  {
+    "display_name": "Inquiry Product Limit - Decrease",
+    "description": "The customer is calling to inquire about decreasing the limit on a specific product.\n\nThey may want to know if they can decease their debit card spending limit."
+  },
+  {
+    "display_name": "Inquiry Rates",
+    "description": "The customer is calling to inquire about current interest rates. They may want to compare rates for different products or seek clarification on how rates are applied to their accounts."
+  },
+  {
+    "display_name": "Inquiry Transaction - Credit (non-specifc credit to an account)",
+    "description": "The customer is calling to inquire about a credit transaction on their account. They may want to understand the source of the credit, verify the amount credited, or seek clarification on how it affects their account balance."
+  },
+  {
+    "display_name": "Inquiry Transaction - Debit (non-specific debit from clients account)",
+    "description": "The customer is calling to inquire about a recent debit transaction from their account. They may want to seek clarification on the details of the transaction, such as the merchant or amount, or they could be looking to dispute the charge if it appears unauthorized."
+  },
+  {
+    "display_name": "Inquiry/Service Bank to Bank Transactions",
+    "description": "The customer is calling to inquire about bank-to-bank transactions. They may want to understand the process for initiating a transfer, check the status of a recent transaction, or clarify any associated fees or limits related to these transfers."
+  },
+  {
+    "display_name": "Inquiry/Service Draft/IBP - Complete IBP (Interbranch Payment - Draft Pickup or credit to account)",
+    "description": "The customer is calling to inquire about completing an Interbranch Payment (IBP) for a draft pickup or credit to their account. They may want to understand the process for initiating the payment, confirm the status of their request, or seek clarification on any associated fees or timelines."
+  },
+  {
+    "display_name": "Inquiry/Service Draft/IBP - Draft Follow Up",
+    "description": "The customer is calling to follow up on a previously issued draft, such as a bank draft. They may want to confirm if the draft has been received or processed, inquire about delays in pickup or crediting, or seek clarification on next steps."
+  },
+  {
+    "display_name": "Inquiry/Service Draft/IBP - IBP Follow Up",
+    "description": "The customer is following up on a previously initiated Interbranch Payment (IBP). They may want to verify whether the transaction has been completed, inquire about any outstanding steps required from their end, or resolve issues related to processing delays."
+  },
+  {
+    "display_name": "Inquiry/Service Draft/IBP - IBP Receipt",
+    "description": "The customer is contacting to request a receipt for their Interbranch Payment (IBP). They may need this documentation for their records, to verify the transaction details, or for accounting purposes."
+  },
+  {
+    "display_name": "Inquiry/Service Draft/IBP - Money Order (Client orders online)",
+    "description": "The customer is calling to inquire about the process for ordering a money order online. They may want to understand the steps involved in placing an order, ask about the associated fees, or seek clarification on the delivery options available for their money order."
+  },
+  {
+    "display_name": "Inquiry/Service Wire - Wire - (Outgoing Wires)",
+    "description": "The customer is calling to send or inquire on how to send a wire transfer. They may want to understand the process for initiating a wire transfer, check the status of a recent outgoing wire, or confirm the fees associated with sending funds."
+  },
+  {
+    "display_name": "Inquiry/Service Wire - Wire Follow Up",
+    "description": "The customer is calling to follow up on a previous wire transfer inquiry. They may want to check on the status of a wire transfer that has not yet been completed, or they could be seeking clarification on any issues that may have arisen during the transfer process."
+  },
+  {
+    "display_name": "Inquiry/Service Wire - Wire Receipt",
+    "description": "The customer is reaching out to request information regarding wire receipts. They may need assistance in obtaining a copy of a wire transfer receipt for their records, or they could be looking to verify the details of a wire transfer that they have received."
+  },
+  {
+    "display_name": "Internal Bill Payment (to PLC, Loan, SPLC)",
+    "description": "The customer is inquiring about an internal bill payment to one of their credit products. They may want to understand the process for making payments towards loans or other internal obligations, or they could be seeking clarification on payment timelines and methods available for these transactions."
+  },
+  {
+    "display_name": "Internal Payment Transaction Inquiry (to PLC, Loan, SPLC)",
+    "description": "The customer is calling to inquire about or make an internal payment transaction to one of their credit products. They may want to understand the status of a recent payment, seek clarification on transaction details, or resolve any discrepancies associated with the payment process."
+  },
+  {
+    "display_name": "Investigation (Non-Fraud) - ABM",
+    "description": "The customer is calling to inquire about a transaction or issue related to an Automated Banking Machine (ABM). They may want to investigate a discrepancy in their account balance, report a malfunctioning machine, or seek clarification on a specific transaction that occurred at an ABM."
+  },
+  {
+    "display_name": "Investigation (Non-Fraud) - Bill Payment",
+    "description": "The customer is contacting us to investigate an issue related to a bill payment. They may want to confirm whether a payment was processed successfully, inquire about a payment that has not been reflected in their account, or seek assistance with a payment that was not received by the intended recipient."
+  },
+  {
+    "display_name": "Investigation (Non-Fraud) - MC Debit (Online, International)",
+    "description": "The customer is calling to address concerns regarding an online or international debit transaction made with their card. They may want to verify the legitimacy of a charge, inquire about foreign transaction fees, or seek assistance with a transaction that appears to be incorrect or unauthorized."
+  },
+  {
+    "display_name": "Investigation (Non-Fraud) - POS Transactions",
+    "description": "The customer is reaching out to discuss a point-of-sale (POS) transaction that requires further investigation. They may be looking to clarify a charge that appears on their statement, dispute a transaction they did not authorize, or seek information about a recent purchase made using their card."
+  },
+  {
+    "display_name": "ISBO/Newcomer Support and Associated Calls - ISBO GIC Inquiry",
+    "description": "The customer is calling to inquire about the Guaranteed Investment Certificate (GIC) options available for international students. They may want to understand the specific features and benefits of these GICs, or they could be seeking assistance with the application process and eligibility requirements."
+  },
+  {
+    "display_name": "ISBO/Newcomer Support and Associated Calls - Product Open Follow Ups",
+    "description": "The customer is reaching out for support related to ISBO/Newcomer services and product follow-ups. They may be looking for assistance with specific product inquiries, seeking clarification on available services, or wanting to discuss their experience as a newcomer to ensure they are receiving the appropriate support."
+  },
+  {
+    "display_name": "IVR Navigation",
+    "description": "The customer is calling to seek assistance with navigating the interactive voice response system. They may want guidance on how to access specific services, or they could be looking for help in understanding the available options within the IVR menu."
+  },
+  {
+    "display_name": "IVR PIN Resets",
+    "description": "The customer is calling to request a reset of their IVR PIN. They may need assistance due to forgetting their current PIN or may want to enhance their account security by changing their existing PIN."
+  },
+  {
+    "display_name": "Joint - Add Joint Account Holder",
+    "description": "The customer is calling to inquire about adding a joint account holder to their account. They may want to understand the necessary documentation required for this process or seek clarification on the implications of adding another individual to their account."
+  },
+  {
+    "display_name": "Joint - Confirm Joint Holder Info",
+    "description": "The customer is reaching out to confirm the information associated with a joint account holder. They may need to verify details such as the joint holder's name, contact information, or any other relevant data to ensure accuracy in their account records."
+  },
+  {
+    "display_name": "Joint - How to Remove Joint Holder",
+    "description": "The customer is seeking guidance on the process to remove a joint account holder. They may want to understand the steps involved, any potential consequences of this action, or the documentation required to complete the removal."
+  },
+  {
+    "display_name": "Lifelong Learning Plan",
+    "description": "The customer is inquiring about the Lifelong Learning Plan options available to them. They may want to understand the eligibility criteria, explore the benefits of participating in the plan, or seek guidance on the application process and associated requirements."
+  },
+  {
+    "display_name": "List of Back Transactions Inquiry",
+    "description": "The customer is inquiring about a list of back transactions on their account. They may want to review past transactions for reconciliation purposes, seek clarification on specific entries, or verify the accuracy of their transaction history."
+  },
+  {
+    "display_name": "Loan Amortization",
+    "description": "The customer is inquiring about the details of their loan amortization schedule. They may want to understand how their payments are structured over time, seek clarification on the impact of additional payments on their loan balance, or explore options for adjusting their repayment terms."
+  },
+  {
+    "display_name": "Lost Cheques",
+    "description": "The customer is calling to report lost cheques and seek assistance with the necessary steps to address the situation. They may want to inquire about stopping payment on the lost cheques, understanding the implications for their account, or requesting replacement cheques."
+  },
+  {
+    "display_name": "Marketing Preference - Give Consent",
+    "description": "The customer is calling to provide consent for marketing communications. They may want to receive promotional offers, updates on new products, or information about services that align with their interests."
+  },
+  {
+    "display_name": "Marketing Preference - Revoke Consent",
+    "description": "The customer is reaching out to revoke their consent for marketing communications. They may wish to stop receiving promotional materials, unsubscribe from newsletters, or limit the types of marketing messages they receive."
+  },
+  {
+    "display_name": "Maturity/Redemption - RGIC Change to Maturity Instructions",
+    "description": "The customer is seeking to change the instructions related to the maturity of their RGIC. They may wish to modify how the funds are handled upon maturity, such as opting for a different reinvestment strategy or specifying a different account for the funds to be transferred to."
+  },
+  {
+    "display_name": "Maturity/Redemption - RGIC Maturity Information",
+    "description": "The customer is calling to obtain information regarding the maturity of their RGIC. They may want to know the maturity date, the amount that will be returned, or the options available to them once the investment matures, such as reinvestment or withdrawal."
+  },
+  {
+    "display_name": "Maturity/Redemption - RGIC Transfer to RRSP",
+    "description": "The customer is inquiring about transferring their RGIC funds to an RRSP. They may want to understand the eligibility requirements for such a transfer, the process involved, or any potential benefits or implications of moving their investment into a registered account."
+  },
+  {
+    "display_name": "Maturity/Redemption - RGIC Withdrawal",
+    "description": "The customer is calling to discuss the withdrawal of funds from their RGIC. They may be looking for details on how to initiate the withdrawal, any associated fees or penalties, or the timeline for receiving their funds after the request is processed."
+  },
+  {
+    "display_name": "Maturity/Redemption - RRSP Withdrawal - Full",
+    "description": "The customer is reaching out to discuss a full withdrawal from their RRSP. They may be looking for information on the steps required to complete the withdrawal, potential tax consequences, or how this decision might impact their long-term financial planning."
+  },
+  {
+    "display_name": "Maturity/Redemption - RRSP Withdrawal - Parial",
+    "description": "The customer is inquiring about the partial withdrawal of their RRSP upon maturity. They may want to understand the process for initiating a partial redemption, clarify any tax implications associated with the withdrawal, or seek information on how it will affect their overall retirement savings strategy."
+  },
+  {
+    "display_name": "Minimum ID",
+    "description": "The customer is required to provide standard identification as their file is missing this. They may want to clarify what forms of ID are acceptable, understand the implications of not meeting these requirements, or seek guidance on how to provide the necessary identification."
+  },
+  {
+    "display_name": "Misdirected Call",
+    "description": "The customer is reaching out but has dialed the wrong number or department. They may be seeking assistance with a specific issue that falls outside the intended scope of the current call or require guidance on how to connect with the appropriate team for their needs."
+  },
+  {
+    "display_name": "Mobile Deposit Transaction Inquiry",
+    "description": "The customer is inquiring about a mobile deposit transaction. They may want to confirm the status of a recent deposit, seek clarification on the processing time, or address any issues related to the deposit amount or image quality."
+  },
+  {
+    "display_name": "Mobile Wallet",
+    "description": "The customer is inquiring about the mobile wallet feature. They may want to understand how to set up their mobile wallet, seek assistance with linking their payment methods, or ask about the security measures in place for transactions made through the mobile wallet."
+  },
+  {
+    "display_name": "Mortgage Support",
+    "description": "The customer is reaching out for assistance with their mortgage-related inquiries. They may want to discuss options for managing their mortgage payments, seek clarification on terms and conditions, or explore refinancing opportunities."
+  },
+  {
+    "display_name": "Moving Money (General ways to move funds)",
+    "description": "The customer is inquiring about general methods for moving funds. They may want to explore options for transferring money between accounts, sending funds to another individual, or understanding the available services for making payments."
+  },
+  {
+    "display_name": "Mutual Fund Support",
+    "description": "The customer is reaching out for assistance with their mutual fund investments. They may have questions about fund performance, seek guidance on investment options, or require help with transactions related to their mutual fund accounts."
+  },
+  {
+    "display_name": "Name Change",
+    "description": "The customer is calling to request a change to their name on their profile. They may need assistance with the documentation required for the name change process or seek clarification on how this change will affect their account and services."
+  },
+  {
+    "display_name": "NSF Conversations Fee Not Reimbursed",
+    "description": "The customer is contacting us regarding a non-sufficient funds (NSF) fee and the agent declined to reimburse the fee. They may be seeking clarification on the bank's policy for fee reimbursement, or they could be inquiring about the specific reasons why their request for reimbursement was denied."
+  },
+  {
+    "display_name": "NSF Conversations Fee Reimbursed - Client Asked",
+    "description": "The customer is calling to ask agent about the reimbursement of a non-sufficient funds (NSF) fee."
+  },
+  {
+    "display_name": "NSF Conversations Fee Reimbursed - PBR Offered",
+    "description": "The customer is reaching out to discuss a non-sufficient funds (NSF) charge and the agent has proactively offered to reimburse the fee. They may be looking for more details about the terms of the reimbursement offer or want to confirm their acceptance of the proposed refund."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Add E-Transfer Recipient",
+    "description": "The customer is calling as they are attempting to log in to online or mobile banking to add an e-Transfer recipient. They may be experiencing issues receiving a one time verification code, having password issues or need assistance with logging in."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Address Update",
+    "description": "The customer is calling as they are attempting to log in to online or mobile banking to update their address. They may be experiencing issues receiving a one time verification code, having password issues or need assistance with logging in."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Bill Related",
+    "description": "The customer is calling as they are attempting to log in to online or mobile banking to complete online or mobile bill payments. They may be experiencing issues receiving a one time verification code, having password issues or need assistance with logging in."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Biometrics",
+    "description": "The customer is calling to inquire about using biometric authentication for their online account. They may want to set up or troubleshoot biometric features, seek information on compatibility with their devices, or understand the security benefits of using biometrics."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Changing The Email Address For E-Statements",
+    "description": "The customer is calling to request a change to the email address associated with their e-statements. They may need assistance with updating their contact information, ensuring that future statements are sent to the correct address, or confirming the change has been processed."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Corrections (Contact Information)",
+    "description": "The customer is calling as they are attempting to log in to online or mobile banking to correct their contact information. They may be experiencing issues receiving a one time verification code, having password issues or need assistance with logging in."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - E-Transfer Related",
+    "description": "The customer is calling for assistance with online sign-on or general issues related to e-transfers. They may need help accessing their online banking account, troubleshooting sign-on problems, or resolving broader issues with sending or receiving e-transfers (not specific to recipient setup)."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Mobile Wallet",
+    "description": "The customer is calling as they are attempting to log in to online or mobile banking to add their card to a mobile wallet. They may be experiencing issues receiving a one time verification code, having password issues or need assistance with logging in"
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Online Notification",
+    "description": "The customer is reaching out to inquire about online notifications related to their account. These may include email alerts, dashboard messages, or in-app notices. They may want to understand the types of notifications available, adjust their settings, or seek assistance with managing their preferences. (Note: This is broader than push notifications.)"
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Online Outage",
+    "description": "The customer is contacting support to report an online outage affecting their access to services. They may be experiencing difficulties logging in, unable to complete transactions, or seeking information on the status of the outage and expected resolution time."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - OTVC Reset",
+    "description": "The customer is calling to request support for online sign on that requires an agent to reset their One Time Verification Code (OTVC).\n\nThey may be locked out of access due to multiple failed attempts, and the only way to resolve this issue is for the agent to reset the verification process in order to regain access."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Password Reset",
+    "description": "The customer is reaching out to request a password reset for their online account. They may have forgotten their current password, encountered difficulties logging in, or wish to enhance their account security by changing their password."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Phone Number Update",
+    "description": "The customer is calling as they are attempting to log in to online or mobile banking to update their phone number. They may be experiencing issues receiving a one time verification code, having password issues or need assistance with logging in."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Push Notification",
+    "description": "The customer is inquiring about push notifications related to their online account. They may want to enable or disable notifications, adjust their preferences for receiving alerts, or seek clarification on the types of notifications available."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Registration",
+    "description": "The customer is calling to inquire about the registration process for online sign-on services. They may need assistance with completing their registration, understanding the requirements, or resolving any issues that arise during the process."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Sign On Assistance (No Registration Or Password Reset Required)",
+    "description": "The customer is seeking assistance with signing on to their online account without needing to register or reset their password. They may be facing technical difficulties, require help navigating the sign-on process, or need clarification on security measures."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Signing On From A New Location",
+    "description": "The customer is reaching out for assistance with signing on to their account from a new location. They may be encountering security prompts, need help verifying their identity, or require guidance on any additional steps needed for access."
+  },
+  {
+    "display_name": "Online Sign On/OTVC Assist - Threat Matrix (VPN Questions)",
+    "description": "The customer is contacting support with questions regarding the threat matrix and VPN usage. They may need information on how to securely access their account while using a VPN, or they may have concerns about potential security risks associated with their connection."
+  },
+  {
+    "display_name": "PAD/EFT Transaction Inquiry",
+    "description": "The customer is calling to inquire about a recent PAD or EFT transaction on their account. They may want to clarify the details of the transaction, such as the amount or the recipient, or they could be seeking assistance with a transaction they do not recognize."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - Chequing Account",
+    "description": "The agent has suggested the client open a new chequing account. They may be interested in understanding the features and benefits of different chequing account offerings or seeking assistance with account setup and management."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - GIC",
+    "description": "The agent has suggested the client open a new GIC account. They may be interested in learning about different GIC options, interest rates, or the terms associated with investing in a GIC."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - GIC ladder",
+    "description": "The agent has suggested the client open a new GIC ladder. They may want to learn how to structure their GIC investments for better liquidity and interest rate management, or discuss the benefits of this approach."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - HISA",
+    "description": "The agent has suggested the client open a new high interest savings account. They may be interested in the interest rates offered, the account's features, or how to open a new HISA."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - Loan",
+    "description": "The agent has suggested the client open a new loan. They may want to discuss the types of loans available, inquire about interest rates, or understand the application process for obtaining a loan."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - Mortgage",
+    "description": "The agent has suggested the client apply for a mortgage. They may want to inquire about different mortgage products, interest rates, or the steps involved in the mortgage application process."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - Multi-Currency Account",
+    "description": "The agent has suggested the client open a new multi-currency account. They may be interested in the benefits of holding multiple currencies, transaction fees, or how to open such an account."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - Mutual Fund",
+    "description": "The agent has suggested the client open a new mutual fund account. They may want to understand the different types of mutual funds available, associated fees, or how to invest in mutual funds."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - Overdraft",
+    "description": "The agent has suggested the client apply for overdraft. They may want to understand the terms and conditions of overdraft protection, inquire about limits, or discuss how to apply for this service."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - PLC",
+    "description": "The agent has suggested the client open a new PLC (Personal Line of Credit) account.  They may want to understand the application process, discuss interest rates, or explore how a PLC can meet their financial needs."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - RGIC",
+    "description": "The agent has suggested the client open a new RGIC (Registered GIC). They may be interested in the terms, interest rates, or how to invest in an RGIC."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - RGIC ladder",
+    "description": "The agent has suggested the client open a new RGIC (Registered GIC) ladder. They may want to understand how this investment strategy works, the benefits of laddering, or how to set up an RGIC ladder."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - RRSP",
+    "description": "The agent has suggested the client open a new RRSP account. They may be interested in exploring investment strategies, understanding contribution limits, or seeking advice on maximizing their retirement savings."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - Simplii Credit Card (Visa)",
+    "description": "The agent has suggested the client open a new Simplii Credit Card. They may want to understand the benefits, rewards program, or the application process for obtaining this credit card."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - SPLC",
+    "description": "The agent has suggested the client open a new SPLC (Secured Personal Line of Credit).  They may want to understand the benefits, application requirements, or how to access funds through an SPLC."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - TFSA",
+    "description": "The agent has suggested the client open a new TFSA account. They may be interested in the contribution limits, investment options available, or how to open a TFSA."
+  },
+  {
+    "display_name": "PBR Initiated Sales Discussions - USD Account",
+    "description": "The agent has suggested the client open a new USD savings account. They may want to understand the benefits, fees associated with the account, or how to open a USD account."
+  },
+  {
+    "display_name": "PLC Limit Increase",
+    "description": "The customer is inquiring about increasing their personal line of credit limit. They may want to understand the eligibility criteria for a limit increase, explore the application process, or discuss the potential impact on their financial situation."
+  },
+  {
+    "display_name": "POA",
+    "description": "The customer is inquiring about the process related to a Power of Attorney (POA). They may want to understand the documentation required to establish a POA, seek clarification on the rights and responsibilities of the attorney-in-fact, or ask about how to update or revoke an existing POA."
+  },
+  {
+    "display_name": "POS Transaction Inquiry",
+    "description": "The customer is calling to inquire about a recent point-of-sale transaction. They may want to verify the details of the transaction, such as the amount or merchant, or they could be seeking clarification on a charge that appears on their statement."
+  },
+  {
+    "display_name": "Presidents Choice Financial Product",
+    "description": "The customer is inquiring about President's Choice financial products. They may want to understand the features and benefits of these offerings, or they could be seeking assistance with application processes or eligibility requirements."
+  },
+  {
+    "display_name": "Privacy of Information",
+    "description": "The customer is calling to inquire about the privacy of their personal information. They may want to understand how their data is collected, used, and protected, or they could be seeking clarification on their rights regarding data access and sharing."
+  },
+  {
+    "display_name": "Product Development - Branches",
+    "description": "The customer is calling to gather information regarding the development of branch services. They may be interested in learning about new branch locations, services offered, or any upcoming changes to existing branches."
+  },
+  {
+    "display_name": "Product Development - Business Account",
+    "description": "The customer is inquiring about the development of business account options. They may want to understand the features tailored for business needs, or they could be seeking information on how to set up a new business account."
+  },
+  {
+    "display_name": "Product Development - Credit Score",
+    "description": "The customer is reaching out to inquire about the development of credit score services. They may want to understand how their credit score is calculated, or they could be seeking advice on improving their credit score."
+  },
+  {
+    "display_name": "Product Development - FHSA",
+    "description": "The customer is inquiring about the development of the First Home Savings Account (FHSA). They may want to understand the benefits and features of this account, or they could be seeking information on how to open one and the eligibility requirements."
+  },
+  {
+    "display_name": "Product Development - Investment Options",
+    "description": "The customer is calling to learn about the development of investment options available. They may be interested in exploring different investment products, or they could be seeking guidance on how to start investing."
+  },
+  {
+    "display_name": "Product Development - Language Options",
+    "description": "The customer is inquiring about the language options available for banking services. They may want to know which languages are supported for account management and customer service, or they could be seeking assistance in a preferred language."
+  },
+  {
+    "display_name": "Product Development - Non-Resident Account",
+    "description": "The customer is calling to learn about the development of accounts for non-residents. They may be interested in the eligibility criteria and features of these accounts, or they could be seeking assistance with the application process."
+  },
+  {
+    "display_name": "Product Development - Quebec Residents",
+    "description": "The customer is reaching out to inquire about products specifically designed for Quebec residents. They may want to understand any unique features or services available to them, or they could be seeking information on compliance with provincial regulations."
+  },
+  {
+    "display_name": "Product Development - TFSA GIC",
+    "description": "The customer is calling to ask about the development of Tax-Free Savings Account Guaranteed Investment Certificates (TFSA GICs). They may be interested in the benefits of this investment option, or they could be looking for details on interest rates and terms."
+  },
+  {
+    "display_name": "Product Development - Transaction Alerts",
+    "description": "The customer is calling to inquire about transaction alerts, a feature that is not currently available."
+  },
+  {
+    "display_name": "Product Development - US Chequing Account",
+    "description": "The customer is calling to inquire about the development of a US chequing account. They may be interested in understanding the features and benefits of this account type, or they could be seeking information on the application process and eligibility requirements."
+  },
+  {
+    "display_name": "Product Development - Youth Account",
+    "description": "The customer is reaching out to learn more about the youth account offerings. They may want to discuss the specific features designed for younger customers, or they could be looking for guidance on how to open an account for a minor."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Cancel Application",
+    "description": "The customer is calling to request the cancellation of their application. They may want to understand the process for cancellation or inquire about any potential implications of withdrawing their application."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Card Activation",
+    "description": "The customer is calling to inquire about the activation of their card. They may want to confirm whether their card has been successfully activated or seek assistance with the activation process if they are experiencing difficulties."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Confirming Account Activation/Approved",
+    "description": "The customer is contacting us to confirm the activation or approval status of their account. They may be looking for reassurance that their account is active and ready for use or need assistance with any outstanding requirements."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Corrections/Credit Bureau Mismatches",
+    "description": "The customer is reaching out to address corrections or mismatches related to their credit bureau report. They may need assistance in resolving discrepancies or understanding the impact of these issues on their application."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Cost of Borrowing Wait (PLC)",
+    "description": "The customer is contacting us to follow up on the cost of borrowing information related to their application. They may be waiting to receive cost of borrowing disclosures or seeking clarification about the terms before proceeding with the product."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Credit Product Follow Up",
+    "description": "The customer is calling to follow up on a credit product they have applied for. They may want to check the status of their application or inquire about the features and benefits associated with the product."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Declined",
+    "description": "The customer is reaching out to discuss the decline of their application. They may want to understand the reasons for the decline and seek guidance on possible next steps or options for reapplication."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Expired Application",
+    "description": "The customer is reaching out to discuss an expired application. They may want to understand the implications of the expiration and inquire about the possibility of reapplying or renewing their application."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Fraud/Fraud Review",
+    "description": "The customer is contacting us regarding a fraud alert or review on their new account. They may want to clarify the nature of the review, report suspicious activity, or seek assistance in resolving any related issues."
+  },
+  {
+    "display_name": "Product Open Follow Ups - ID",
+    "description": "The customer is contacting us to discuss issues related to their identification verification. They may need clarification on acceptable forms of ID or want to confirm whether their submitted identification has been received and verified."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Income Issues/Questions",
+    "description": "The customer is reaching out to discuss questions or concerns related to their income verification. They may need assistance in providing the necessary documentation or clarification on how their income affects their application."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Joint Agreement",
+    "description": "The customer is inquiring about the status of a joint agreement they have submitted or that is missing from their application. They may want to understand the next steps in the process or seek clarification on any requirements that need to be fulfilled."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Safescan / ID Alert",
+    "description": "The customer is calling to follow up on a Safescan or ID alert that has been triggered. They may be following up on a triggered ID alert or Safescan result and want to understand why the alert occurred or how to resolve it."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Secure Email Sent",
+    "description": "The customer is calling to follow up on a recently applied product that is other than a credit card account, and a secure email was sent to the customer during the call by agent.\n\nThey may want to follow up on a recently applied chequing account status, but later agent found out a secure email need to be sent to the customer to gather information."
+  },
+  {
+    "display_name": "Product Open Follow Ups - Signature Card",
+    "description": "The customer is reaching out to follow up on their new account opening and are missing a signature card. They may be looking for updates on the status of their application or have questions on how to get a new signature card and how to send it to the bank"
+  },
+  {
+    "display_name": "Product Open Follow Ups - Timeline Issues/Questions",
+    "description": "The customer is calling to follow up on a recently applied product other than a credit card account and inquire about the timeline related issues or questions."
+  },
+  {
+    "display_name": "Promo Support - Asking For Availiable Offers",
+    "description": "The customer is proactively asking about which promotional offers are currently available to them. They may be looking to compare offers, learn about newly launched promotions, or find out what they qualify for."
+  },
+  {
+    "display_name": "Promo Support - Campaign End Date",
+    "description": "The customer is calling to find out the end date of a specific promotional campaign. They may want to ensure they take action before the campaign concludes or inquire about any upcoming offers after the campaign ends."
+  },
+  {
+    "display_name": "Promo Support - Client Enrolled/Called To Accept Offer",
+    "description": "The customer is calling to confirm that they have accepted a promotional offer. They may want to verify that their enrollment has been processed successfully or check what actions are still required after accepting the offer."
+  },
+  {
+    "display_name": "Promo Support - Confirming Enrollment",
+    "description": "The customer is calling to verify that they are successfully enrolled in a promotional offer. They may not recall whether they completed the process and want confirmation that their enrollment is active and recorded properly."
+  },
+  {
+    "display_name": "Promo Support - Did Not Receive Confirmation Email",
+    "description": "The customer is reaching out because they did not receive a confirmation email regarding their promotional enrollment. They may want assistance in resending the email or verifying their enrollment status."
+  },
+  {
+    "display_name": "Promo Support - Eligibility",
+    "description": "The customer is calling to ask agent about if they are qualified for applying a specific promotional offer of an account other than a credit card account."
+  },
+  {
+    "display_name": "Promo Support - Error (Example - Refer a friend error when trying to apply online)",
+    "description": "The customer is reporting an error encountered while trying to apply for a promotional offer online. They may need assistance troubleshooting the issue or guidance on how to successfully complete their application."
+  },
+  {
+    "display_name": "Promo Support - Escalation",
+    "description": "The customer is requesting an escalation of their issue related to promotional support. They may feel that their concern requires higher-level attention or additional assistance beyond the initial support provided."
+  },
+  {
+    "display_name": "Promo Support - How To Move Funds For The Promo",
+    "description": "The customer is inquiring about the process for transferring funds to take advantage of a promotional offer. They may seek guidance on the specific steps required to complete the transfer or clarification on any eligibility criteria associated with the promotion."
+  },
+  {
+    "display_name": "Promo Support - How/When Is The Payout Deposited",
+    "description": "The customer is seeking information on how and when payouts from a promotional offer are deposited. They may want to clarify the timeline for receiving their payout or understand the process involved."
+  },
+  {
+    "display_name": "Promo Support - Interest - General Questions",
+    "description": "The customer is reaching out with general questions regarding interest rates associated with promotional offers. They may want to understand how interest is calculated or inquire about any changes to rates during the promotion."
+  },
+  {
+    "display_name": "Promo Support - Keeping Funds In The Account Until The End Of THE Campaign",
+    "description": "The customer is inquiring about the process of keeping funds in their account until the end of a promotional campaign. They may want to understand any implications or requirements associated with maintaining their balance during this period."
+  },
+  {
+    "display_name": "Promo Support - Online Offer Page",
+    "description": "The customer is looking for assistance with accessing or navigating the promotional offer page online. They may want help finding the page, understanding how to use it, or clarifying information presented digitally."
+  },
+  {
+    "display_name": "Promo Support - Online Referral Link",
+    "description": "The customer is inquiring about the online referral link for a promotional offer. They may want to understand how to access the link or clarify the process for sharing it with others."
+  },
+  {
+    "display_name": "Promo Support - Pay Out Not Received",
+    "description": "The customer is reaching out because they have not received their payout from a promotional offer. They may want to investigate the status of their payout or understand the reasons for the delay."
+  },
+  {
+    "display_name": "Promo Support - PBR Initiated Conversation",
+    "description": "The agent has proactively advised the client of an offer they qualify for. They may have questions regarding the information provided during the call or seek clarification on specific promotional details discussed."
+  },
+  {
+    "display_name": "Promo Support - Promo Code",
+    "description": "The customer is seeking assistance with a promotional code. They may want to know how to apply the code, check its validity, or inquire about any specific terms associated with its use."
+  },
+  {
+    "display_name": "Promo Support - Rate Matches",
+    "description": "The customer is contacting support regarding rate matches related to promotional offers. They may want to inquire about the process for matching rates or understand the conditions that apply."
+  },
+  {
+    "display_name": "Promo Support - Targeted Promo Questions (my friend was targeted, why was not I)",
+    "description": "The customer is contacting support with questions about targeted promotional offers. They may be curious about why they were not selected for a promotion that a friend received or want to know the criteria for targeting."
+  },
+  {
+    "display_name": "Rate Decrease",
+    "description": "The customer is inquiring about a potential decrease in their interest rate. They may want to understand the factors that influence rate changes, seek clarification on how a decrease could impact their payments, or explore options for refinancing to take advantage of lower rates."
+  },
+  {
+    "display_name": "Registered Product Transfer In/Out - Transfer In",
+    "description": "The customer is calling to inquire about transferring registered products into their account. They may want to understand the process involved, including any necessary documentation or requirements, or they could be seeking clarification on the timeline for completing the transfer."
+  },
+  {
+    "display_name": "Registered Product Transfer In/Out - Transfer Out",
+    "description": "The customer is reaching out to discuss the process of transferring registered products out of their account. They may be looking for information on the steps required to initiate the transfer, any potential fees involved, or the impact on their account status during the transfer process."
+  },
+  {
+    "display_name": "Release of Funds - Approved",
+    "description": "The customer is calling to request that funds are released and it is approved. They may want to verify the amount that has been released, inquire about the expected timeline for the funds to be available, or seek clarification on any conditions associated with the release."
+  },
+  {
+    "display_name": "Release of Funds - Declined",
+    "description": "The customer is reaching to request that funds are released and it is declined. They may be looking for specific reasons behind the decision, seeking guidance on how to rectify the situation, or asking about alternative options for accessing their funds."
+  },
+  {
+    "display_name": "Right of Offset Transaction Inquiry",
+    "description": "The customer is inquiring about a right of offset transaction. They may want to understand how this transaction affects their account balance, seek clarification on the process involved, or inquire about the implications for their overall financial standing."
+  },
+  {
+    "display_name": "Secure Email Assistance",
+    "description": "The customer is reaching out for assistance with secure email communications. They may need help accessing secure messages, understanding how to send or receive secure emails, or resolving issues related to email security protocols."
+  },
+  {
+    "display_name": "Secure Message Portal Reset",
+    "description": "The customer is calling to request assistance with resetting their access to the secure message portal. They may need help recovering their login credentials, or they could be experiencing issues with accessing their messages and require guidance on how to resolve these problems."
+  },
+  {
+    "display_name": "Service Bill Payment",
+    "description": "The customer is calling to pay a bill registered to their card. They may want to understand the payment options available, confirm the payment amount, or seek assistance with a payment that has not been processed."
+  },
+  {
+    "display_name": "Service Card Holds and Limits",
+    "description": "The customer is calling to change their card holds and limits. They may want to understand the current holds or limits placed on their card, inquire about the reasons for these holds, or seek clarification on the spending limits associated with their service card."
+  },
+  {
+    "display_name": "Service Fee Conversations Not Reimbursed",
+    "description": "The customer is calling to discuss service fees and request a reimbursement; the agent has declined to reimburse. They may want to inquire about the reasons for the lack of reimbursement, seek clarification on the eligibility criteria for fee waivers, or request assistance in resolving the issue."
+  },
+  {
+    "display_name": "Service Fee Conversations Reimbursed - Client Asked",
+    "description": "The customer is calling to ask agent about the reimbursement of service fees.\n\nThey may noticed a service fee after a service and they didn't know Simplii charges the fee and ask agent to reimburse."
+  },
+  {
+    "display_name": "Service Fee Conversations Reimbursed - PBR Offered",
+    "description": "The customer is reaching out to discuss a service fee and the agent proactively offered a reimbursement. They may be looking for details on the specific fees eligible for reimbursement or want to confirm the terms and conditions associated with the offered reimbursement."
+  },
+  {
+    "display_name": "Service Product Limit - Decrease",
+    "description": "The customer is calling to request a decrease in their service product limit. They may want to lower their limit for personal budgeting reasons or to align with changes in their financial situation."
+  },
+  {
+    "display_name": "Signature Card",
+    "description": "The customer is inquiring about their signature card. They may want to request a new card, update their signature on file, or seek clarification on the usage and acceptance of their signature card for transactions."
+  },
+  {
+    "display_name": "Simplii Contact Information",
+    "description": "The customer is calling to gather contact information for Simplii. They may be looking for an address, phone, fax or email address."
+  },
+  {
+    "display_name": "Statements - Statement Preferences",
+    "description": "The customer is calling to discuss their statement preferences. They may want to update their delivery method, such as switching between electronic and paper statements, or they could be looking to modify the frequency of their statements to better suit their needs."
+  },
+  {
+    "display_name": "Statements - Statement Questions",
+    "description": "The customer is reaching out with questions regarding their statements. They may seek clarification on specific charges, inquire about the details of transactions listed, or request assistance in understanding the overall format and information presented in their statements."
+  },
+  {
+    "display_name": "Statements - Statement Reprints",
+    "description": "The customer is requesting a reprint of their statements. They may need copies of past statements for record-keeping purposes, or they could be looking to obtain statements that were lost or not received, ensuring they have access to their financial information."
+  },
+  {
+    "display_name": "Stop Payment - Add",
+    "description": "The customer is calling to request the addition of a stop payment on a specific transaction. They may be concerned about an unauthorized payment or wish to prevent a check from being cashed due to various reasons, such as a dispute or cancellation of services."
+  },
+  {
+    "display_name": "Stop Payment - Remove",
+    "description": "The customer is reaching out to request the removal of a previously placed stop payment. They may have resolved the issue that prompted the stop payment or wish to allow the transaction to proceed as originally intended."
+  },
+  {
+    "display_name": "Tax Receipts - RRSP Contribution",
+    "description": "The customer is reaching out to obtain information regarding their RRSP contribution tax receipt. They may be looking to confirm the amount contributed during the tax year, ask about the process for obtaining the receipt, or seek clarification on how it impacts their tax filing."
+  },
+  {
+    "display_name": "Tax Receipts - T4RSP",
+    "description": "The customer is contacting us to discuss their T4RSP tax receipt. They may want to verify the details on the receipt, inquire about how to obtain it, or ask questions related to the tax implications of their registered retirement savings plan withdrawals."
+  },
+  {
+    "display_name": "Tax Receipts - T5",
+    "description": "The customer is calling to inquire about their T5 tax receipt. They may want to understand how to access their T5 form, clarify the information included on the receipt, or seek assistance with any discrepancies they have noticed."
+  },
+  {
+    "display_name": "Technology Outages",
+    "description": "The customer is calling to inquire about recent technology outages affecting services. They may want to understand the cause of the disruption, seek updates on the resolution timeline, or report issues they are experiencing as a result of the outage."
+  },
+  {
+    "display_name": "Temporary Overdraft",
+    "description": "The customer is inquiring about the temporary overdraft feature on their account. They may want to understand the eligibility criteria, request a temporary overdraft limit, or clarify the terms and conditions associated with this service."
+  },
+  {
+    "display_name": "Third Party Deposit",
+    "description": "The customer is inquiring about the process for making a deposit from a third party. They may want to understand the necessary documentation required for such deposits or seek clarification on any limitations or fees associated with third party transactions."
+  },
+  {
+    "display_name": "Transaction - Online Purchase",
+    "description": "The customer is calling to inquire about an online purchase transaction. They may want to confirm the details of the transaction, check the status of their order, or address any issues related to the payment process."
+  },
+  {
+    "display_name": "Transaction - Refund",
+    "description": "The customer is reaching out to discuss a refund transaction. They may be seeking information on the status of a refund request, wanting to understand the refund process, or needing assistance with discrepancies related to a refund amount."
+  },
+  {
+    "display_name": "Transfer Funds (Internal Accounts)",
+    "description": "The customer is calling to inquire about transferring funds between their internal accounts. They may want to understand the process for initiating a transfer, check the status of a pending transfer, or clarify any associated fees or limits related to these transactions."
+  },
+  {
+    "display_name": "Transfer Funds Transaction Inquiry",
+    "description": "The customer is inquiring about a recent funds transfer transaction. They may want to confirm the status of the transfer, seek clarification on any fees associated with the transaction, or request details regarding the processing time and expected delivery of the funds."
+  },
+  {
+    "display_name": "Transfer to Other Customer",
+    "description": "The customer is calling to request a transfer to another customer. They may want to initiate a funds transfer between accounts, inquire about the process for transferring ownership of an account, or seek assistance with a specific transaction involving another customer."
+  },
+  {
+    "display_name": "Travel Notice",
+    "description": "The customer is calling to set up a travel notice for their account. They may want to inform the bank of their travel plans to ensure uninterrupted access to their account while abroad or inquire about any specific requirements or recommendations related to their travel notice."
+  },
+  {
+    "display_name": "Unclaimed Funds",
+    "description": "The customer is inquiring about unclaimed funds associated with their account. They may want to understand the process for claiming these funds, check the status of a previous claim, or seek clarification on eligibility requirements for accessing unclaimed amounts."
+  },
+  {
+    "display_name": "Wait Time",
+    "description": "The customer is inquiring about the current wait time for service. They may want to understand the estimated duration before their call is answered or seek information on peak times to better plan their contact."
+  }
+]

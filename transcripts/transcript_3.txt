@@ -1,0 +1,5 @@
+Turn 1: User: Hi, I'm trying to get into my account on the app but it says my temporary code is invalid.
+Turn 2: Agent: I see. It might have expired. I can resend a new verification code to your phone.
+Turn 3: User: Thanks. While you're doing that, can I also add my card to my phone? I want to pay by just tapping it at the store.
+Turn 4: Agent: Yes, I can walk you through the setup for your phone's digital wallet once we get you logged in.
+Turn 5: User: Also, does the card itself work for those contactless machines? Or do I always have to use my phone now?

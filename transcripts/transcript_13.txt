@@ -1,0 +1,8 @@
+Turn 1: User: My card expired last month and I still haven't seen the new one in the mail.
+Turn 2: Agent: It should have arrived by now. Let me check when it was dispatched.
+Turn 3: User: It's been weeks. I've had to go into a branch just to get cash. It's so inconvenient.
+Turn 4: Agent: I see it was sent out on the 5th. It might have been lost in the post.
+Turn 5: User: This happens every time I need a new card from you guys. Why is it so slow?
+Turn 6: Agent: I apologize for the delay. I can cancel that one and send another by express delivery.
+Turn 7: User: Please do. I can't keep spending my lunch breaks waiting in line at the bank.
+Turn 8: Agent: I've put the rush order in. You should have it within two business days this time.

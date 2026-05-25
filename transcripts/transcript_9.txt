@@ -1,0 +1,8 @@
+Turn 1: User: There's a charge for $45 on my statement from yesterday that I don't recognize.
+Turn 2: Agent: I see a transaction for $45 at a local cafe. Does that ring a bell?
+Turn 3: User: No, I was at home all day yesterday. This is really annoying.
+Turn 4: Agent: I understand your concern. Would you like to file a formal dispute for this charge?
+Turn 5: User: I just want to know why it's there. Your security should be better than this.
+Turn 6: Agent: We take these matters seriously. I can start an inquiry to get more details from the merchant.
+Turn 7: User: Please do. It's frustrating having to deal with these errors on my account.
+Turn 8: Agent: I've initiated the process. You'll see a temporary credit while we look into it.

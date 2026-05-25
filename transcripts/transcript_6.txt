@@ -1,0 +1,8 @@
+Turn 1: User: Hi, I'm new in town and I need to find where I can get some cash.
+Turn 2: Agent: I can help with that. If you tell me your current intersection, I can find the nearest machine for you.
+Turn 3: User: I'm at Bay and King. 
+Turn 4: Agent: There's a branch with several machines just half a block north of you.
+Turn 5: User: Perfect. Also, I've forgotten the code for my card, can I change it there?
+Turn 6: Agent: You can't change a forgotten code at the machine, but I can help you reset it here first.
+Turn 7: User: Okay, let's do that. And is there a limit on how much I can take out at once?
+Turn 8: Agent: For that specific machine, the daily withdrawal limit on your account is $500.

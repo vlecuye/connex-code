@@ -1,0 +1,8 @@
+Turn 1: User: Hi, I'd like to check how much I have in my main account.
+Turn 2: Agent: Of course, let me pull that up for you. Your current balance is $1,250.
+Turn 3: User: Okay, great. I need to send some of that to my sister. How can I do that?
+Turn 4: Agent: You can use our electronic transfer service through the mobile app or online portal.
+Turn 5: User: I'm in the app now, but I don't see where to add her as a recipient.
+Turn 6: Agent: Just tap on the 'Send Money' tab and look for the 'Manage Contacts' section to add her details.
+Turn 7: User: Found it! Now, how long does it usually take for her to get the notification?
+Turn 8: Agent: Typically, the notification is sent within minutes of you completing the transaction.

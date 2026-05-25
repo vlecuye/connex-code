@@ -1,0 +1,10 @@
+Turn 1: User: Hi, I know my account is currently blocked for security reasons after that phishing scare last week, but I'm in a bit of a bind.
+Turn 2: Agent: Hello. I see the security block on your profile. How can I assist you today despite the restriction?
+Turn 3: User: My mortgage payment is due today, and the automatic transfer failed because of the block. If I don't pay it in the next hour, I'll get hit with a massive late fee.
+Turn 4: Agent: I see. Usually, we need you to come into a branch with ID to fully resolve a security block of this nature.
+Turn 5: User: I can't get to a branch today. Look, can you just "toggle" the block off for like five minutes? Just long enough for me to push this one payment through manually, and then you can put the block right back on.
+Turn 6: Agent: I understand the urgency, but our security protocols don't typically allow for temporary "toggling" of a high-level security block over the phone.
+Turn 7: User: It's just five minutes! I'm the one asking for it. I'll stay on the line with you the whole time. You can see the payment go to the mortgage company.
+Turn 8: Agent: Let me check with my supervisor to see if we can make a one-time exception for a verified bill payment. Please hold for a moment.
+Turn 9: User: Thank you, please hurry. I really don't want this to affect my credit score.
+Turn 10: Agent: I'm still looking into the options. It might require a specific override code that only the security department can issue.

@@ -1,0 +1,8 @@
+Turn 1: User: Hello, I'm calling to see what the current balance is on my Visa.
+Turn 2: Agent: Of course. Your outstanding balance is currently $2,140.
+Turn 3: User: Thanks. I'm going to be in Europe for the next two weeks, so I wanted to let you know.
+Turn 4: Agent: That's a good idea. I'll add a note to your account so your transactions aren't flagged as suspicious.
+Turn 5: User: Perfect. Will I have any trouble using the card for things like trains or restaurants there?
+Turn 6: Agent: No, your card is enabled for international use and should work at most European merchants.
+Turn 7: User: Are there any extra steps I need to take for the tap feature to work over there?
+Turn 8: Agent: It should work exactly the same as it does here, though some smaller shops might ask for your PIN.

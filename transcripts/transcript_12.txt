@@ -1,0 +1,8 @@
+Turn 1: User: I sent a transfer for a used bike I found online, but the person stopped responding.
+Turn 2: Agent: I'm sorry to hear that. Did the person already accept the funds?
+Turn 3: User: Yes, they did. Is there any way to get that money back?
+Turn 4: Agent: Once a transfer is accepted, it's very difficult to reverse. We can look into it, though.
+Turn 5: User: This is so unfair. I thought your transfers were safe to use for things like this.
+Turn 6: Agent: We always recommend only sending money to people you know and trust personally.
+Turn 7: User: I'm really upset about this. $300 is a lot of money for me to just lose.
+Turn 8: Agent: I understand. I'll note this down for our security team to investigate the recipient's account.

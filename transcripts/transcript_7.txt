@@ -1,0 +1,8 @@
+Turn 1: User: I have three different savings accounts and it's getting confusing. Can I give them names?
+Turn 2: Agent: Absolutely! We can assign custom labels like 'Rainy Day' or 'Vacation Fund' to each one.
+Turn 3: User: That would be so helpful. Let's name the one ending in 4567 'Home Down Payment'.
+Turn 4: Agent: Done. Would you also like to set up notifications for when those balances change?
+Turn 5: User: Yes, I'd like to know if the 'Home' account drops below a certain amount.
+Turn 6: Agent: I can set that up for you. You'll get a message whenever it hits that threshold.
+Turn 7: User: Great. Oh, I should probably update my contact info too, my old work email is still on file.
+Turn 8: Agent: No problem, what's the new address you'd like to use for your digital correspondence?

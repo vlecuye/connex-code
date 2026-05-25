@@ -1,0 +1,10 @@
+Turn 1: User: Hi, I'm calling about a credit card application I submitted last Thursday. I haven't heard back yet.
+Turn 2: Agent: I can certainly check the status for you. Do you have your application reference number?
+Turn 3: User: Yes, it's APP-882190. I did get an automated email saying it was on hold for "additional verification."
+Turn 4: Agent: Let me pull that up. Okay, I see the application. It looks like it's been flagged by our Safescan system.
+Turn 5: User: Safescan? What is that? The email mentioned a security flag, which sounds kind of scary. Is someone using my identity?
+Turn 6: Agent: Not necessarily. A Safescan or ID Alert flag often just means there's a mismatch between the information on your application and what's in the public record or credit bureau files.
+Turn 7: User: Like what? My address? I moved about three months ago, maybe that's it?
+Turn 8: Agent: That could definitely trigger it. It's designed to prevent identity theft by flagging inconsistencies.
+Turn 9: User: Okay, so how do I clear this flag so my application can move forward? I really need that card for a trip next month.
+Turn 10: Agent: I will need you to upload two pieces of documentation to our secure portal: a utility bill with your new address and a copy of your driver's license. Once our verification team reviews those, the flag should be cleared.

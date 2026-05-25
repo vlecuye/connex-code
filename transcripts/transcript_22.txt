@@ -1,0 +1,8 @@
+Customer: Hi, I'm at a store right now and my card is being declined. It's really embarrassing. Can you tell me what's wrong?
+Agent: I'm sorry to hear that. I can certainly look into this for you. Are you referring to your debit card or your credit card?
+Customer: It's my Visa card. I've used it three times already today with no problems, but now it's just not going through. 
+Agent: Thank you. I see a block on the account. Did you happen to misplace the card recently or perhaps receive a text about a suspicious transaction?
+Customer: No, none of that. I have the card right here in my hand. I haven't lost it, and I haven't seen any alerts about fraud. It was working perfectly fine twenty minutes ago.
+Agent: I understand. I'm looking at the status now. It shows as an active card, but there is a restriction preventing new authorizations. I don't see a specific fraud flag or a report of loss.
+Customer: So it's active but blocked for no reason? I just need to pay for these items and get home. Why would a perfectly good card just stop working out of nowhere?
+Agent: It is unusual. I'll need to transfer you to our authorizations team to identify the specific cause and lift the hold manually.

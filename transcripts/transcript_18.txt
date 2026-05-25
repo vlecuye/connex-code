@@ -1,0 +1,8 @@
+Turn 1: User: I've decided to move my banking to a different company, so I'd like to close my accounts here.
+Turn 2: Agent: I'm sorry to hear that you're leaving us. May I ask what prompted this decision?
+Turn 3: User: They just offered me a better deal on my mortgage. I need to transfer my remaining funds out.
+Turn 4: Agent: I can help with the closing process. We can initiate a final transfer of your balance.
+Turn 5: User: I tried to do a large transfer yesterday but it was blocked. Why is it so hard to move my own money?
+Turn 6: Agent: There are often limits on large daily transfers for security. I can help override that for your final closure.
+Turn 7: User: This whole process has been such a headache. I just want this to be over with.
+Turn 8: Agent: I'll get everything finalized for you now. You'll receive a confirmation letter once the accounts are fully settled.
